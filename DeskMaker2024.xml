@@ -1,0 +1,1522 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.malighting.de/grandma2/xml/MA" xsi:schemaLocation="http://schemas.malighting.de/grandma2/xml/MA http://schemas.malighting.de/grandma2/xml/3.9.60/MA.xsd" major_vers="3" minor_vers="9" stream_vers="60">
+	<Info datetime="2024-04-04T01:45:17" showfile="patch - macro probahoz222" />
+	<Macro index="0" name="HorpiDesk">
+		<Macroline index="0" disabled="true">
+			<text>------------------------------------ &quot; DEFAULT SETTINGS &quot; -----------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="1">
+			<text>SelectDrive 4 ; Import &quot;Horpi&quot; At UserProfile 2 ; Store User horpi ; Assign User horpi / password=operator ; Assign User horpi UserProfile 2 ; Login &quot;horpi&quot; &quot;operator&quot; ; ClearAll</text>
+			<info>USER PROFILE</info>
+		</Macroline>
+		<Macroline index="2">
+			<text>Assign Root 3.1 /Agenda = Stopped ; Assign Root 3.1 /Remotes = &quot;Login Enabled&quot; ; Assign Root 3.1 /Telnet = &quot;Login Disabled&quot; ; Assign Root 3.3 /Startup = &quot;Plugin 24&quot;</text>
+			<info>DEFAULT SETTINGS</info>
+		</Macroline>
+		<Macroline index="3">
+			<text>Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page +</text>
+			<info>PAGE SETUP</info>
+		</Macroline>
+		<Macroline index="4">
+			<text>Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page +</text>
+			<info>PAGE SETUP</info>
+		</Macroline>
+		<Macroline index="5">
+			<text>Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page + ; Page +</text>
+			<info>PAGE SETUP</info>
+		</Macroline>
+		<Macroline index="6" disabled="true">
+			<text>------------------------------------ &quot; IMPORT THINGS&quot; ------------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="7">
+			<text>Import &quot;MyForms&quot; At Form 25 /o /nc ; Import &quot;MyImages&quot; At Image 14 /o /nc ; Import &quot;MyMacros&quot; At Macro 2 /o /nc ; Import &quot;MyTricks&quot; At MAtricks 2 /o /nc ; Import &quot;SetMATricks&quot; At MAtricks 101</text>
+			<info>IMPORT MY THINGS</info>
+		</Macroline>
+		<Macroline index="8">
+			<text>Import &quot;JDC VIEW&quot; At Plugin 2 ; Import &quot;MAGIC PANEL VIEW&quot; At Plugin 3 ; Import &quot;CLEANER&quot; At Plugin 4 ; Import &quot;CLEANUP&quot; At Plugin 5 ; Import &quot;RECAST&quot; At Plugin 6 ; Import &quot;PIXEL CLONER&quot; At Plugin 7</text>
+			<info>IMPORT MY THINGS</info>
+		</Macroline>
+		<Macroline index="9">
+			<text>Import &quot;PRESET OFFSETTER&quot; At Plugin 8 ; Import &quot;REAPER IMPORT&quot; At Plugin 9 ; Import &quot;REAPER TO TC&quot; At Plugin 10 ; Import &quot;REAPER LIVE&quot; At Plugin 11 ; Import &quot;REAPER CONTROL&quot; At Plugin 12 ; Import &quot;LAYOUT FX&quot; At Plugin 13 ; Import &quot;COLOR PICKER&quot; At Plugin 14</text>
+			<info>IMPORT MY THINGS</info>
+		</Macroline>
+		<Macroline index="10">
+			<text>Import &quot;COLOR FX&quot; At Plugin 15 ; Import &quot;COLOR FADE&quot; At Plugin 16 ; Import &quot;COLOR DELAY&quot; At Plugin 17 ; Import &quot;POSITION PICKER&quot; At Plugin 18 ; Import &quot;POSITION FX&quot; At Plugin 19 ; Import &quot;POSITION FADE&quot; At Plugin 20</text>
+			<info>IMPORT MY THINGS</info>
+		</Macroline>
+		<Macroline index="11">
+			<text>Import &quot;POSITION DELAY&quot; At Plugin 21 ; Import &quot;TRACK MACRO&quot; At Plugin 22 ; Import &quot;CLOCK VIEW&quot; At Plugin 23 ; Import &quot;SHOW LOCK&quot; At Plugin 24 ; Import &quot;GROUP LABELER&quot; At Plugin 25 ; Import &quot;FIXTURE COUNTER&quot; At Plugin 26 ; Import &quot;PYRO SAFETY&quot; At Plugin 27</text>
+			<info>IMPORT MY THINGS</info>
+		</Macroline>
+		<Macroline index="12" disabled="true">
+			<text>-------------------------------- &quot; DEFAULT PRESETS &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="13">
+			<text>ClearAll ; Store Preset 0.1 Thru 34 /o /nc ; Store Preset 2.1 Thru 23 /o /nc ; Store Preset 3.1 Thru 14 /o /nc ; Store Preset 4.1 Thru 15 /o /nc ; Store Preset 5.1 Thru 11 /o /nc ; Store Preset 6.1 Thru 3 /o /nc ; Store Preset 7.1 Thru 5 /o /nc</text>
+			<info>STORE DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="14">
+			<text>Label Preset 0.1 &quot;SHUTTER OPEN&quot; ; Label Preset 5.1 &quot;SHUTTER OPEN&quot; ; Label Preset 0.2 &quot;SYNC MED&quot; ; Label Preset 5.2 &quot;SYNC MED&quot; ; Label Preset 0.3 &quot;SYNC MAX&quot; ; Label Preset 5.3 &quot;SYNC MAX&quot; ; Label Preset 0.4 &quot;RNDM MED&quot; ; Label Preset 5.4 &quot;RNDM MED&quot; ; Label Preset 0.5 &quot;RNDM MAX&quot; ; Label Preset 5.5 &quot;RNDM MAX&quot; ; Label Preset 0.6 &quot;ZOOM NARROW&quot; ; Label Preset 6.1 &quot;ZOOM NARROW&quot; ; Label Preset 0.7 &quot;ZOOM MEDIUM&quot; ; Label Preset 6.2 &quot;ZOOM MEDIUM&quot; ; Label Preset 0.8 &quot;ZOOM WIDE&quot; ; Label Preset 6.3 &quot;ZOOM WIDE&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="15">
+			<text>Label Preset 0.9 &quot;GOBO OPEN&quot; ; Label Preset 3.1 &quot;GOBO OPEN&quot; ; Label Preset 0.10 &quot;GOBO 1&quot; ; Label Preset 3.2 &quot;GOBO 1&quot; ; Label Preset 0.11 &quot;GOBO 2&quot; ; Label Preset 3.3 &quot;GOBO 2&quot; ; Label Preset 0.12 &quot;GOBO 3&quot; ; Label Preset 3.4 &quot;GOBO 3&quot; ; Label Preset 0.13 &quot;GOBO 4&quot; ; Label Preset 3.5 &quot;GOBO 4&quot; ; Label Preset 0.14 &quot;GOBO 5&quot; ; Label Preset 3.6 &quot;GOBO 5&quot; ; Label Preset 0.15 &quot;GOBO SPIN&quot; ; Label Preset 3.7 &quot;GOBO SPIN&quot; ; Label Preset 0.16 &quot;GOBO STOMP&quot; ; Label Preset 3.8 &quot;GOBO STOMP&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="16">
+			<text>Label Preset 0.17 &quot;GOBO &gt;&quot; ; Label Preset 3.9 &quot;GOBO &gt;&quot; ; Label Preset 0.18 &quot;GOBO &gt;&gt;&quot; ; Label Preset 3.10 &quot;GOBO &gt;&gt;&quot; ; Label Preset 0.19 &quot;ANIM / FX OPEN&quot; ; Label Preset 3.11 &quot;ANIM / FX OPEN&quot; ; Label Preset 0.20 &quot;ANIM / FX STOMP&quot; ; Label Preset 3.12 &quot;ANIM / FX STOMP&quot; ; Label Preset 0.21 &quot;ANIM / FX &gt;&quot; ; Label Preset 3.13 &quot;ANIM / FX &gt;&quot; ; Label Preset 0.22 &quot;ANIM / FX &gt;&gt;&quot; ; Label Preset 3.14 &quot;ANIM / FX &gt;&gt;&quot; ; Label Preset 0.23 &quot;PRISM OPEN&quot; ; Label Preset 5.6 &quot;PRISM OPEN&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="17">
+			<text>Label Preset 0.24 &quot;LINEAR PRISM&quot; ; Label Preset 5.7 &quot;LINEAR PRISM&quot; ; Label Preset 0.25 &quot;CIRCULAR PRISM&quot; ; Label Preset 5.8 &quot;CIRCULAR PRISM&quot; ; Label Preset 0.26 &quot;PRISM STOMP&quot; ; Label Preset 5.9 &quot;PRISM STOMP&quot; ; Label Preset 0.27 &quot;PRISM &gt;&quot; ; Label Preset 5.10 &quot;PRISM &gt;&quot; ; Label Preset 0.28 &quot;PRISM &gt;&gt;&quot; ; Label Preset 5.11 &quot;PRISM &gt;&gt;&quot; ; Label Preset 0.29 &quot;PYRO SAFE&quot; ; Label Preset 7.1 &quot;PYRO SAFE&quot; ; Label Preset 0.30 &quot;FLAME ENABLED&quot; ; Label Preset 7.2 &quot;FLAME ENABLED&quot; ; Label Preset 0.31 &quot;FLAME HEIGHT&quot; ; Label Preset 7.3 &quot;FLAME HEIGHT&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="18">
+			<text>Label Preset 0.32 &quot;FOFENY DEFAULT&quot; ; Label Preset 0.33 &quot;LAMP ON&quot; ; Label Preset 7.4 &quot;LAMP ON&quot; ; Label Preset 0.34 &quot;LAMP OFF&quot; ; Label Preset 7.5 &quot;LAMP OFF&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="19">
+			<text>Label Preset 4.1 &quot;FEHER&quot; ; Label Preset 4.2 &quot;PIROS&quot; ; Label Preset 4.3 &quot;NARANCS&quot; ; Label Preset 4.4 &quot;SARGA&quot; ; Label Preset 4.5 &quot;LIME&quot; ; Label Preset 4.6 &quot;ZOLD&quot; ; Label Preset 4.7 &quot;TURKIZ&quot; ; Label Preset 4.8 &quot;CIAN&quot; ; Label Preset 4.9 &quot;LAVENDER&quot; ; Label Preset 4.10 &quot;KEK&quot; ; Label Preset 4.11 &quot;LILA&quot; ; Label Preset 4.12 &quot;MAGENTA&quot; ; Label Preset 4.13 &quot;PINK&quot; ; Label Preset 4.14 &quot;CTO&quot; ; Label Preset 4.15 &quot;CTB&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="20">
+			<text>Label Preset 2.1 &quot;STR&quot; ; Label Preset 2.2 &quot;FAN&quot; ; Label Preset 2.3 &quot;XXX&quot; ; Label Preset 2.4 &quot;XXX OUT&quot; ; Label Preset 2.5 &quot;FAN IN&quot; ; Label Preset 2.6 &quot;CENTER&quot; ; Label Preset 2.7 &quot;STR MED&quot; ; Label Preset 2.8 &quot;FAN MED&quot; ; Label Preset 2.9 &quot;XXX MED&quot; ; Label Preset 2.10 &quot;XXX OUT MED&quot; ; Label Preset 2.11 &quot;W&quot; ; Label Preset 2.12 &quot;CENTER UP&quot; ; Label Preset 2.13 &quot;STR UP&quot; ; Label Preset 2.14 &quot;FAN UP&quot; ; Label Preset 2.15 &quot;XXX UP&quot; ; Label Preset 2.16 &quot;XXX OUT UP&quot; ; Label Preset 2.17 &quot;X&quot; ; Label Preset 2.18 &quot;DRUM&quot; ; Label Preset 2.19 &quot;BASS&quot; ; Label Preset 2.20 &quot;GUITAR&quot; ; Label Preset 2.21 &quot;KEY&quot; ; Label Preset 2.22 &quot;ACL&quot; ; Label Preset 2.23 &quot;ACL UP&quot;</text>
+			<info>LABEL DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="21">
+			<text>Appearance Preset 0.1 Thru 5 + 5.1 Thru 5 /r=100 /g=100 /b=100 ; Appearance Preset 0.6 Thru 8 + 6.1 Thru 3 /r=100 /g=100 /b=0 ; Appearance Preset 0.9 Thru 18 + 3.1 Thru 10 /r=0 /g=100 /b=0 ; Appearance Preset 0.19 Thru 22 + 3.11 Thru 14 /r=0 /g=100 /b=100 ; Appearance Preset 0.23 Thru 28 + 5.6 Thru 11 /r=50 /g=0 /b=100 ; Appearance Preset 0.29 Thru 31 + 7.1 Thru 3 /r=100 /g=50 /b=0 ; Appearance Preset 0.32 /r=0 /g=0 /b=0 ; Appearance Preset 0.33 Thru 34 + 7.4 Thru 5 /r=100 /g=0 /b=0</text>
+			<info>COLOR DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="22">
+			<text>Appearance Preset 4.&quot;FEHER&quot; /r=100 /g=100 /b=100 ; Appearance Preset 4.&quot;PIROS&quot; /r=100 /g=0 /b=0 ; Appearance Preset 4.&quot;NARANCS&quot; /r=100 /g=50 /b=0 ; Appearance Preset 4.&quot;SARGA&quot; /r=100 /g=100 /b=0 ; Appearance Preset 4.&quot;LIME&quot; /r=50 /g=100 /b=0 ; Appearance Preset 4.&quot;ZOLD&quot; /r=0 /g=100 /b=0 ; Appearance Preset 4.&quot;TURKIZ&quot; /r=0 /g=100 /b=50 ; Appearance Preset 4.&quot;CIAN&quot; /r=0 /g=100 /b=100 ; Appearance Preset 4.&quot;LAVENDER&quot; /r=0 /g=50 /b=100 ; Appearance Preset 4.&quot;KEK&quot; /r=0 /g=0 /b=100</text>
+			<info>COLOR DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="23">
+			<text>Appearance Preset 4.&quot;LILA&quot; /r=50 /g=0 /b=100 ; Appearance Preset 4.&quot;MAGENTA&quot; /r=100 /g=0 /b=100 ; Appearance Preset 4.&quot;PINK&quot; /r=100 /g=0 /b=50 ; Appearance Preset 4.&quot;CTO&quot; /r=100 /g=60 /b=40 ; Appearance Preset 4.&quot;CTB&quot; /r=40 /g=60 /b=100</text>
+			<info>COLOR DEF PRESETS</info>
+		</Macroline>
+		<Macroline index="24" disabled="true">
+			<text>--------------------------------------- &quot; MAKE WORLDS &quot; ---------------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="25">
+			<text>ClearAll ; Fixture Thru ; On Feature position ; Store World 101 /o /nc ; Label World 101 &quot;POSITION&quot; ; ClearAll</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="26">
+			<text>ClearAll ; Fixture Thru ; On Feature gobo1 ; Store World 102 /o /nc ; Label World 102 &quot;GOBO&quot; ; ClearAll</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="27">
+			<text>ClearAll ; Fixture Thru ; On Feature gobo2 ; Store World 102 /m /nc ; ClearAll</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="28">
+			<text>ClearAll ; Fixture Thru ; On Feature gobo3 ; Store World 102 /m /nc ; ClearAll</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="29" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Feature goboanimation ; Store World 102 /m /nc ; ClearAll</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="30" delay="-1">
+			<text>ClearAll ; Macro &quot;MAKE GOBO&quot;</text>
+			<info>MAKE GOBO PRESETS</info>
+		</Macroline>
+		<Macroline index="31">
+			<text>ClearAll ; Fixture Thru ; On Attribute colorrgb1 ; Store World 103 /o /nc ; Label World 103 &quot;COLOR MIX&quot; ; ClearAll</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="32">
+			<text>ClearAll ; Fixture Thru ; On Attribute colorrgb2 ; Store World 103 /m /nc</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="33">
+			<text>ClearAll ; Fixture Thru ; On Attribute colorrgb3 ; Store World 103 /m /nc</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="34" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Attribute colorrgb5 ; Store World 103 /m /nc</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="35" delay="-1">
+			<text>Macro &quot;MAKE COLOR&quot;</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="36">
+			<text>ClearAll ; Fixture Thru ; On Feature color1 ; Store World 104 /o /nc ; Label World 104 &quot;COLOR WHEEL&quot; ; ClearAll</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="37">
+			<text>ClearAll ; Fixture Thru ; On Feature color2 ; Store World 104 /m /nc ; ClearAll</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="38">
+			<text>ClearAll ; Fixture Thru ; On Feature color3 ; Store World 104 /m /nc ; ClearAll</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="39" delay="0.1">
+			<text>World 103 ; Fixture Thru ; Store World 104 /r /nc ; ClearAll ; World 1</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="40" delay="-1">
+			<text>Macro &quot;MAKE COLOR2&quot;</text>
+			<info>MAKE COLOR PRESETS</info>
+		</Macroline>
+		<Macroline index="41" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Feature shutter ; Store World 105 /o /nc ; Label World 105 &quot;SHUTTER&quot;</text>
+			<info>MAKE SHUTTER PRESETS</info>
+		</Macroline>
+		<Macroline index="42" delay="-1">
+			<text>Macro &quot;MAKE SHUTTER&quot;</text>
+			<info>MAKE SHUTTER PRESETS</info>
+		</Macroline>
+		<Macroline index="43">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;effectwheel&quot; ; Store World 106 /o /nc ; Label World 106 &quot;PRISM&quot; ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="44">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;effectindexrotate&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="45">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma1&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="46">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma1_pos&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="47">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma2&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="48">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma2_pos&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="49">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma3&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="50" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;prisma3_pos&quot; ; Store World 106 /m /nc ; ClearAll</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="51" delay="-1">
+			<text>Macro &quot;MAKE PRISM&quot;</text>
+			<info>MAKE PRISM PRESETS</info>
+		</Macroline>
+		<Macroline index="52">
+			<text>ClearAll ; Fixture Thru ; On Feature focus ; Store World 107 /o /nc ; Label World 107 &quot;ZOOM&quot; ; ClearAll</text>
+			<info>MAKE ZOOM PRESETS</info>
+		</Macroline>
+		<Macroline index="53" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;iris&quot; ; Store World 107 /m /nc ; ClearAll</text>
+			<info>MAKE ZOOM PRESETS</info>
+		</Macroline>
+		<Macroline index="54" delay="-1">
+			<text>Macro &quot;MAKE ZOOM&quot;</text>
+			<info>MAKE ZOOM PRESETS</info>
+		</Macroline>
+		<Macroline index="55">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;flame&quot; ; Store World 108 /o /nc ; Label World 108 &quot;PYROTECHNICS&quot; ; ClearAll</text>
+			<info>MAKE PYRO PRESETS</info>
+		</Macroline>
+		<Macroline index="56">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;safefire&quot; ; Store World 108 /m /nc</text>
+			<info>MAKE PYRO PRESETS</info>
+		</Macroline>
+		<Macroline index="57" delay="0.1">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;puffduration&quot; ; Store World 108 /m /nc</text>
+			<info>MAKE PYRO PRESETS</info>
+		</Macroline>
+		<Macroline index="58" delay="-1">
+			<text>Macro &quot;MAKE PYRO&quot;</text>
+			<info>MAKE PYRO PRESETS</info>
+		</Macroline>
+		<Macroline index="59" disabled="true">
+			<text>--------------------------------------- &quot; MAKE LAYOUTS &quot; ---------------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="60">
+			<text>ClearAll ; Store Layout 1 Thru 6 /o /nc ; Assign Layout 1 Thru 6 /gridx = 0 ; ClearAll ; Fixture Thru ; Store Layout 1 + 2 /m /nc ; Label Layout 1 &quot;TOP VIEW&quot; ; Label Layout 2 &quot;FRONT VIEW&quot;</text>
+			<info>STORE LAYOUTSű</info>
+		</Macroline>
+		<Macroline index="61">
+			<text>Label Layout 3 &quot;TRUSS&quot; ; ClearAll ; Fixture *tr* ; Store Layout 3 /m /nc ; ClearAll ; Fixture *front* ; Store Layout 3 /m /nc</text>
+			<info>ASSIGN LAYOUTSű</info>
+		</Macroline>
+		<Macroline index="62">
+			<text>Label Layout 4 &quot;FLOOR&quot; ; ClearAll ; Fixture *floor* ; Store Layout 4 /m /nc</text>
+			<info>ASSIGN LAYOUTSű</info>
+		</Macroline>
+		<Macroline index="63">
+			<text>Label Layout 5 &quot;PIXEL&quot; ; ClearAll ; Fixture *bar* ; Store Layout 5 /m /nc ; Label Layout 6 &quot;PYRO&quot;</text>
+			<info>ASSIGN LAYOUTSű</info>
+		</Macroline>
+		<Macroline index="64" disabled="true">
+			<text>-------------------------------- &quot; SET VARIABLES &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="65" delay="0.01">
+			<text>SetVar $CICLP = CI6LJLOEFRGYCLP42</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="66">
+			<text>SetVar $CIDUS = CIEGMT58E19XDUS42</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="67" delay="0.01">
+			<text>SetVar $CIRP = CIBUOYLQVATMRP42</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="68" delay="0.01">
+			<text>SetVar $CISL = CIPBTHROQQEASL42</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="69">
+			<text>SetVar $CISHV = CI8TU1GPL8XASHV42</text>
+		</Macroline>
+		<Macroline index="70" delay="0.01">
+			<text>SetVar $storegroup = 6</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="71" delay="0.01">
+			<text>SetVar $storefade = 16</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="72" delay="0.01">
+			<text>SetVar $storebutton = 118</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="73" delay="0.01">
+			<text>SetVar $safetyexec = 131</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="74" delay="0.01">
+			<text>SetVar $safetyseq = 123</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="75" delay="0.01">
+			<text>SetVar $pyroseq = 124</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="76" delay="0.01">
+			<text>SetVar $safetymacro = 110</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="77" delay="0.01">
+			<text>SetVar $atmocount = 0</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="78" delay="0.01">
+			<text>SetVar $pirocount = 0</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="79" delay="0.01">
+			<text>SetVar $timer = 2</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="80" delay="0.01">
+			<text>SetVar $remote = 1</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="81" delay="0.01">
+			<text>SetVar $layoutnum = 7</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="82">
+			<text>SetVar $ypos = 0</text>
+			<info>SET VARIABLES</info>
+		</Macroline>
+		<Macroline index="83" disabled="true">
+			<text>-------------------------------- &quot; BASE FIXTURE SETUP &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="84" delay="0.05">
+			<text>SetVar $fixturetype = WASH</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="85" delay="0.05">
+			<text>ClearAll ; Fixture *$fixturetype*</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="86" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Assign Macro 1.HorpiDesk.88 Thru 113 /disabled=no</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="87" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype* ; Store World $fixturetype /o /nc ; ClearAll ; World $fixturetype</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="88" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; Store Group $storegroup /o /nc ; Assign Group $storegroup At Executor 1.$storefade ; Fix Executor 1.$storefade ; AddVar $storefade = 1</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="89" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; Store Layout $fixturetype /o /nc ; Assign Layout $fixturetype /gridx = 0</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="90" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="91" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; ALL&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="92" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="93" delay="0.05" disabled="true">
+			<text>SetVar $pos = &quot;TR1&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="94" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="95" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; &quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="96" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = $pos</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="97" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$pos*</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="98" delay="0.05" disabled="true">
+			<text>[$SelectedFixturesCount == 0 ] AddVar $storegroup = 1 ; Assign Macro 1.HorpiDesk.101 /wait=&quot;follow&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="99" delay="0.05" disabled="true">
+			<text>[$SelectedFixturesCount &gt; 0 ] ClearAll ; Fixture *$pos* ; Store Group $storegroup /o /nc</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="100" delay="-1" disabled="true">
+			<text>[$SelectedFixturesCount &gt; 0 ] Plugin &quot;GROUP NAMER&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="101" delay="0.05" disabled="true">
+			<text>[$pos == &quot;FRONT&quot;] Goto Macro 1.HorpiDesk.108</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="102" delay="0.05" disabled="true">
+			<text>[$pos == &quot;FLOOR&quot;] SetVar $pos = &quot;FRONT&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="103" delay="0.05" disabled="true">
+			<text>[$pos == &quot;TR3&quot;] SetVar $pos = &quot;FLOOR&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="104" delay="0.05" disabled="true">
+			<text>[$pos == &quot;TR2&quot;] SetVar $pos = &quot;TR3&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="105" delay="0.05" disabled="true">
+			<text>[$pos == &quot;TR1&quot;] SetVar $pos = &quot;TR2&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="106" delay="0.05" disabled="true">
+			<text>Goto Macro 1.HorpiDesk.95</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="107" delay="0.05" disabled="true">
+			<text>ClearAll ; World &quot;POSITION&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="108" delay="0.05" disabled="true">
+			<text>Fixture *$fixturetype* ; Store World 110 /o /nc</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="109" delay="0.05" disabled="true">
+			<text>[$SelectedFixturesCount == 0 ] Assign Macro 1.HorpiDesk.111 /wait=&quot;follow&quot; ; Delete World 110 /nc</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="110" delay="-1" disabled="true">
+			<text>[$SelectedFixturesCount &gt; 0 ] Macro &quot;MAKE POSITION&quot;</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="111" delay="0.05" disabled="true">
+			<text>World 1 ; Assign Group *$fixturetype* At Layout 1 /m /nc ; ClearAll</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="112" delay="0.05" disabled="true">
+			<text>Assign Macro 1.HorpiDesk.101 + 111 /wait=&quot;go&quot; ; Assign Macro 1.HorpiDesk.88 Thru 113 /disabled=yes</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="113" delay="0.05">
+			<text>[$fixturetype == BLINDER] Goto Macro 1.HorpiDesk.123</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="114" delay="0.05">
+			<text>[$fixturetype == STROBE] SetVar $fixturetype = BLINDER</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="115" delay="0.05">
+			<text>[$fixturetype == BAR] SetVar $fixturetype = STROBE</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="116" delay="0.05">
+			<text>[$fixturetype == LED] SetVar $fixturetype = BAR</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="117" delay="0.05">
+			<text>[$fixturetype == BEAM] SetVar $fixturetype = LED</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="118" delay="0.05">
+			<text>[$fixturetype == SPOT] SetVar $fixturetype = BEAM</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="119" delay="0.05">
+			<text>[$fixturetype == WASH] SetVar $fixturetype = SPOT</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="120" delay="0.05">
+			<text>World 1</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="121" delay="0.05">
+			<text>Goto Macro 1.HorpiDesk.86</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="122" delay="0.1">
+			<text>ClearAll</text>
+			<info>WORK WITH LAMPS</info>
+		</Macroline>
+		<Macroline index="123" delay="0.05">
+			<text>SetVar $fixturetype = FLAME</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="124" delay="0.05">
+			<text>ClearAll ; Fixture *$fixturetype*</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="125">
+			<text>[$SelectedFixturesCount &gt; 0 ] Assign Macro 1.HorpiDesk.127 Thru 176 /disabled=no ; AddVar $pirocount = 1 ; Assign Macro 1.HorpiDesk.168 /wait=&quot;go&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="126" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype* ; Store World &quot;PYRO&quot; /m /nc ; ClearAll ; World &quot;PYRO&quot; /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="127" delay="0.05" disabled="true">
+			<text>Fixture *$fixturetype* ; Store Group $storegroup /o /nc ; ClearAll</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="128" delay="0.05" disabled="true">
+			<text>Fixture *counter* ; Store Group $storegroup /r /nc ; ClearAll</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="129" delay="0.05" disabled="true">
+			<text>Fixture *safety* ; Store Group $storegroup /r /nc ; ClearAll</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="130" delay="0.05" disabled="true">
+			<text>Label Group $storegroup $fixturetype ; Appearance Group $storegroup /r=50 /g=0 /b=0 ; AddVar $storegroup = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="131" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Timer $timer ; Label Timer $timer $fixturetype</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="132" delay="0.05" disabled="true">
+			<text>Assign Timer $timer /TimerMode = &quot;Countdown&quot; /TimeUnit = &quot;1/10 Seconds&quot; /Countdowntime = 2M /AlertType = &quot;Popup&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="133" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Assign Timer $timer /AlertText = &quot;TÜZ KIFOGYOTT&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="134" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Assign Timer $timer /AlertText = &quot;SZIKRA KIFOGYOTT&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="135" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Assign Timer $timer /AlertText = &quot;CO2 KIFOGYOTT&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="136" delay="0.05" disabled="true">
+			<text>AddVar $timer = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="137" delay="0.05" disabled="true">
+			<text>Store Remote 3.$remote ; Assign Remote 3.$remote /type=&quot;CMD&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="138" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Assign Remote 3.$remote /cmd=&quot;go timer FLAME&quot; /dmx = 100.2</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="139" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Assign Remote 3.$remote /cmd=&quot;go timer SPARK&quot; /dmx = 100.4</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="140" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Assign Remote 3.$remote /cmd=&quot;go timer CO2&quot; /dmx = 100.6</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="141" delay="0.05" disabled="true">
+			<text>AddVar $remote = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="142" delay="0.05" disabled="true">
+			<text>Store Remote 3.$remote ; Assign Remote 3.$remote /type=&quot;CMD&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="143" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Assign Remote 3.$remote /cmd=&quot;pause timer FLAME&quot; /dmx = 100.3</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="144" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Assign Remote 3.$remote /cmd=&quot;pause timer SPARK&quot; /dmx = 100.5</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="145" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Assign Remote 3.$remote /cmd=&quot;pause timer CO2&quot; /dmx = 100.7</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="146" delay="0.05" disabled="true">
+			<text>AddVar $remote = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="147" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Sequence $safetyseq ; Store Sequence $safetyseq Cue 1 + 2 /o /nc ; Appearance Sequence $safetyseq /r=0 /g=0 /b=0 ; Assign Sequence $safetyseq At Executor 1.$safetyexec</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="148" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Label Sequence $safetyseq &quot;FLAME-SAFETY&quot; ; Label Sequence $safetyseq Cue 1 &quot;FIRE DISABLE&quot; ; Label Sequence $safetyseq Cue 2 &quot;FIRE ENABLE&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="149" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Label Sequence $safetyseq &quot;SPARK-SAFETY&quot; ; Label Sequence $safetyseq Cue 1 &quot;SPARK DISABLE&quot; ; Label Sequence $safetyseq Cue 2 &quot;SPARK ENABLE&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="150" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Label Sequence $safetyseq &quot;CO2-SAFETY&quot; ; Label Sequence $safetyseq Cue 1 &quot;CO2 DISABLE&quot; ; Label Sequence $safetyseq Cue 2 &quot;CO2 ENABLE&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="151" delay="0.05" disabled="true">
+			<text>[$fixturetype == CONFETTI] Label Sequence $safetyseq &quot;CONFETTI-SAFETY&quot; ; Label Sequence $safetyseq Cue 1 &quot;CONFETTI DISABLE&quot; ; Label Sequence $safetyseq Cue 2 &quot;CONFETTI ENABLE&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="152" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Sequence $pyroseq ; Appearance Sequence $pyroseq /r=0 /g=0 /b=0</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="153" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Label Sequence $pyroseq &quot;FLAME&quot; ; Label Sequence $pyroseq Cue 1 &quot;FIRE&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="154" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Label Sequence $pyroseq &quot;SPARK&quot; ; Label Sequence $pyroseq Cue 1 &quot;SPARK&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="155" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Label Sequence $pyroseq &quot;CO2&quot; ; Label Sequence $pyroseq Cue 1 &quot;CO&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="156" delay="0.05" disabled="true">
+			<text>[$fixturetype == CONFETTI] Label Sequence $pyroseq &quot;CONFETTI&quot; ; Label Sequence $pyroseq Cue 1 &quot;SHOT&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="157" delay="0.05" disabled="true">
+			<text>BlindEdit On ; World &quot;PYRO&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="158" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype*safety* ; At Preset 0.&quot;PYRO SAFE&quot; ; Store Sequence $safetyseq Cue 1 /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="159" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype*safety* ; At Preset 0.&quot;FLAME ENABLED&quot; ; Store Sequence $safetyseq Cue 2 /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="160" delay="0.05" disabled="true">
+			<text>ClearAll ; Group $fixturetype ; At Preset 0.&quot;FLAME HEIGHT&quot; ; Store Sequence $pyroseq Cue 1 /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="161" delay="0.05" disabled="true">
+			<text>ClearAll ; World 1 ; BlindEdit Off ; World 1 ; ClearAll</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="162" delay="0.05" disabled="true">
+			<text>Store Macro $safetymacro ; Store Macro 1.$safetymacro.1 Thru 2</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="163" delay="0.05" disabled="true">
+			<text>[$fixturetype == FLAME] Label Macro $safetymacro &quot;FLAME SAFETY&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="164" delay="0.05" disabled="true">
+			<text>[$fixturetype == SPARK] Label Macro $safetymacro &quot;SPARK SAFETY&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="165" delay="0.05" disabled="true">
+			<text>[$fixturetype == CO2] Label Macro $safetymacro &quot;CO2 SAFETY&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="166" delay="0.05" disabled="true">
+			<text>[$fixturetype == CONFETTI] Label Macro $safetymacro &quot;CONFETTI SAFETY&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="167" disabled="true">
+			<text>Plugin &quot;PYRO SAFE MACRO&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="168" delay="0.05" disabled="true">
+			<text>ClearAll ; SelFix Group $fixturetype ; Store Layout 6 /x=2 /y=$ypos /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="169" delay="0.05" disabled="true">
+			<text>Assign Macro $safetymacro At Layout 6 /x=0 /y=$ypos /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="170" delay="0.05" disabled="true">
+			<text>AddVar $ypos = 1.5</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="171" delay="0.05" disabled="true">
+			<text>AddVar $safetyexec = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="172" delay="0.05" disabled="true">
+			<text>AddVar $safetymacro = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="173" delay="0.05" disabled="true">
+			<text>AddVar $safetyseq = 2</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="174" delay="0.05" disabled="true">
+			<text>AddVar $pyroseq = 2</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="175" delay="0.05" disabled="true">
+			<text>Assign Macro 1.HorpiDesk.127 Thru 176 /disabled=yes ; Assign Macro 1.HorpiDesk.168 /wait=&quot;follow&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="176" delay="0.05">
+			<text>[$fixturetype == CONFETTI] Goto Macro 1.HorpiDesk.182</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="177" delay="0.05">
+			<text>[$fixturetype == CO2] SetVar $fixturetype = CONFETTI</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="178" delay="0.05">
+			<text>[$fixturetype == SPARK] SetVar $fixturetype = CO2</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="179" delay="0.05">
+			<text>[$fixturetype == FLAME] SetVar $fixturetype = SPARK</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="180" delay="0.05">
+			<text>Goto Macro 1.HorpiDesk.125</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="181" delay="0.05">
+			<text>ClearAll</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="182" delay="0.05">
+			<text>[$pirocount &gt; 1] Store Macro $safetymacro ; Store Macro 1.$safetymacro.1 Thru 10 /o /nc ; Label Macro $safetymacro &quot;SAFETY ALL&quot; ; Assign Macro $safetymacro At Layout 6 /x=0 /y=-1.5 /m /nc</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="183" delay="0.05">
+			<text>[$pirocount &gt; 1] Assign Macro 1.&quot;SAFETY ALL&quot;.1 /cmd=&quot;goto macro 1.110.1&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.2 /cmd=&quot;goto macro 1.111.1&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.5 /cmd=&quot;copy image 16 at 33 /o /nc&quot; /wait=&quot;go&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.6 /cmd=&quot;goto macro 1.110.2&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.7 /cmd=&quot;goto macro 1.111.2&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.10 /cmd=&quot;copy image 15 at 33 /o /nc&quot; /wait=&quot;go&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="184" delay="0.05">
+			<text>[$pirocount == 2] Delete Macro 1.&quot;SAFETY ALL&quot;.3 + 4 + 8 + 9</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="185" delay="0.05">
+			<text>[$pirocount &gt; 2] Assign Macro 1.&quot;SAFETY ALL&quot;.3 /cmd=&quot;goto macro 1.112.1&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.4 /cmd=&quot;goto macro 1.112.2&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="186" delay="0.05">
+			<text>[$pirocount == 3] Delete Macro 1.&quot;SAFETY ALL&quot;.4 + 9</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="187" delay="0.05">
+			<text>[$pirocount &gt; 3] Assign Macro 1.&quot;SAFETY ALL&quot;.4 /cmd=&quot;goto macro 1.113.1&quot; ; Assign Macro 1.&quot;SAFETY ALL&quot;.9 /cmd=&quot;goto macro 1.113.2&quot;</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="188" delay="0.05">
+			<text>SetVar $fixturetype = GEYSER</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="189" delay="0.05">
+			<text>Fixture *$fixturetype*</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="190" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] ClearAll ; Fixture *$fixturetype* ; Store World &quot;PYRO&quot; /m /nc ; &quot;Store Group $storegroup /o /nc ;  ClearAll ;  Label Group $storegroup $fixturetype ;  Appearance Group $storegroup /r=50 /g=0 /b=0 ;  AddVar $storegroup = 1 ;  AddVar $pirocount = 1</text>
+			<info>WORK WITH PYRO</info>
+		</Macroline>
+		<Macroline index="191" delay="0.05">
+			<text>SetVar $fixturetype = &quot;LOW FOG&quot;</text>
+		</Macroline>
+		<Macroline index="192" delay="0.05">
+			<text>Fixture *$fixturetype*</text>
+		</Macroline>
+		<Macroline index="193" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] ClearAll ; Fixture *$fixturetype* ; Store World &quot;PYRO&quot; /m /nc ; Store Group $storegroup /o /nc ; ClearAll ; Label Group $storegroup $fixturetype ; Appearance Group $storegroup /r=50 /g=0 /b=0 ; AddVar $storegroup = 1 ; AddVar $pirocount = 1</text>
+		</Macroline>
+		<Macroline index="194">
+			<text>[$pirocount == 0] Delete Image 15 Thru 32</text>
+		</Macroline>
+		<Macroline index="195" delay="0.05">
+			<text>[$pirocount == 1] AddVar $storegroup = 5</text>
+		</Macroline>
+		<Macroline index="196" delay="0.05">
+			<text>[$pirocount == 2] AddVar $storegroup = 4</text>
+		</Macroline>
+		<Macroline index="197" delay="0.05">
+			<text>[$pirocount == 3] AddVar $storegroup = 3</text>
+		</Macroline>
+		<Macroline index="198" delay="0.05">
+			<text>[$pirocount == 4] AddVar $storegroup = 2</text>
+		</Macroline>
+		<Macroline index="199" delay="0.05">
+			<text>[$pirocount == 5] AddVar $storegroup = 1</text>
+		</Macroline>
+		<Macroline index="200" delay="0.05">
+			<text>[$pirocount == 6] ClearAll</text>
+		</Macroline>
+		<Macroline index="201" delay="0.05">
+			<text>SetVar $storegroup2 = $storegroup</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="202" delay="0.1">
+			<text>AddVar $storegroup = 6</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="203" delay="0.05">
+			<text>SetVar $fixturetype = WASH</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="204" delay="0.05">
+			<text>World 1 ; ClearAll ; Fixture *$fixturetype*</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="205" delay="0.05">
+			<text>[$SelectedFixturesCount == 0 ] Assign Macro 1.&quot;HorpiDesk&quot;.211 + 215 + 219 + 223 + 227 + 231 + 234 /wait =&quot;follow&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="206" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] World $fixturetype ; Assign Macro 1.HorpiDesk.208 Thru 235 /disabled=no</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="207" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="208" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; EVEN&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="209" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; MAtricksFilter evenid ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="210" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="211" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="212" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; ODD&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="213" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; MAtricksFilter oddid ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="214" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="215" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="216" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; SYM EVEN&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="217" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="218" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="219" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="220" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; SYM ODD&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="221" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="222" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="223" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="224" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; LEFT&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="225" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="226" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="227" delay="0.05" disabled="true">
+			<text>SetVar $fixturename = $fixturetype</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="228" delay="0.05" disabled="true">
+			<text>AddVar $fixturename = &quot; RIGHT&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="229" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Group $storegroup ; ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="230" delay="-1" disabled="true">
+			<text>Plugin &quot;GROUP NAMER&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="231" delay="0.05" disabled="true">
+			<text>AddVar $storegroup = -1</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="232" delay="0.05" disabled="true">
+			<text>ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="233" delay="-1" disabled="true">
+			<text>ClearAll ; Macro &quot;E/O Maker&quot;</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="234" delay="0.05" disabled="true">
+			<text>World 1 ; Assign Macro 1.HorpiDesk.208 Thru 235 /disabled=yes</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="235" delay="0.05">
+			<text>[$fixturetype == BLINDER] Goto Macro 1.HorpiDesk.244</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="236" delay="0.05">
+			<text>[$fixturetype == STROBE] SetVar $fixturetype = BLINDER</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="237" delay="0.05">
+			<text>[$fixturetype == BAR] SetVar $fixturetype = STROBE</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="238" delay="0.05">
+			<text>[$fixturetype == LED] SetVar $fixturetype = BAR</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="239" delay="0.05">
+			<text>[$fixturetype == BEAM] SetVar $fixturetype = LED</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="240" delay="0.05">
+			<text>[$fixturetype == SPOT] SetVar $fixturetype = BEAM</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="241" delay="0.05">
+			<text>[$fixturetype == WASH] SetVar $fixturetype = SPOT</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="242" delay="0.05">
+			<text>Assign Macro 1.&quot;HorpiDesk&quot;.211 + 215 + 219 + 223 + 227 + 231 + 234 /wait =&quot;go&quot; ; Goto Macro 1.HorpiDesk.205</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="243" delay="0.05">
+			<text>Delete MAtricks 101 Thru</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="244">
+			<text>ClearAll</text>
+			<info>E/O/SYM GROUP BUILDS</info>
+		</Macroline>
+		<Macroline index="245" disabled="true">
+			<text>-------------------------------- &quot; COLORIZE SHITS &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="246">
+			<text>Appearance Group *WASH* /r=100 /g=0 /b=100</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="247">
+			<text>Appearance Group *SPOT* /r=0 /g=100 /b=0</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="248">
+			<text>Appearance Group *BEAM* /r=0 /g=50 /b=100</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="249">
+			<text>Appearance Group *LED* /r=50 /g=0 /b=100</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="250">
+			<text>Appearance Group *BAR* /r=100 /g=50 /b=0</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="251">
+			<text>Appearance Group *STROBE* /r=100 /g=100 /b=100</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="252">
+			<text>Appearance Group *BLINDER* /r=100 /g=100 /b=0</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="253">
+			<text>Appearance Group *ALL* /r=100 /g=0 /b=0</text>
+			<info>COLOR GROUPS</info>
+		</Macroline>
+		<Macroline index="254">
+			<text>ClearAll ; Group *tr1* ; Store Group 1 ; Label Group 1 &quot;TR1&quot; ; Appearance Group 1 /r=15 /g=15 /b=15</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="255">
+			<text>ClearAll ; Group *tr2* ; Store Group 2 ; Label Group 2 &quot;TR2&quot; ; Appearance Group 2 /r=15 /g=15 /b=15</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="256">
+			<text>ClearAll ; Group *tr3* ; Store Group 3 ; Label Group 3 &quot;TR3&quot; ; Appearance Group 3 /r=15 /g=15 /b=15</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="257">
+			<text>ClearAll ; Group *floor* ; Store Group 4 ; Label Group 4 &quot;FLOOR&quot; ; Appearance Group 4 /r=15 /g=15 /b=15</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="258">
+			<text>ClearAll ; Group *front* ; Store Group 5 ; Label Group 5 &quot;FRONT&quot; ; Appearance Group 5 /r=15 /g=15 /b=15</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="259">
+			<text>ClearAll ; Fixture Thru ; MAtricksFilter evenid ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;EVEN&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="260">
+			<text>ClearAll ; Fixture Thru ; MAtricksFilter oddid ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;ODD&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="261">
+			<text>ClearAll ; Group *sym*even* ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;SYM EVEN&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="262">
+			<text>ClearAll ; Group *sym*odd* ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;SYM ODD&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="263">
+			<text>ClearAll ; Group *left* ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;LEFT&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="264">
+			<text>ClearAll ; Group *right* ; Store Group $storegroup2 ; Label Group $storegroup2 &quot;RIGHT&quot; ; Appearance Group $storegroup2 /r=15 /g=15 /b=15 ; AddVar $storegroup2 = 1</text>
+			<info>STORE ALL GROUPS</info>
+		</Macroline>
+		<Macroline index="265">
+			<text>ClearAll ; Fixture *wash*front* ; Store Group *even* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="266">
+			<text>ClearAll ; Fixture *wash*front* ; Store Group *odd* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="267">
+			<text>ClearAll ; Fixture *wash*front* ; Store Group *left* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="268">
+			<text>ClearAll ; Fixture *wash*front* ; Store Group *right* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="269">
+			<text>ClearAll ; Fixture *spot*front* ; Store Group *even* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="270">
+			<text>ClearAll ; Fixture *spot*front* ; Store Group *odd* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="271">
+			<text>ClearAll ; Fixture *spot*front* ; Store Group *left* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="272">
+			<text>ClearAll ; Fixture *spot*front* ; Store Group *right* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="273">
+			<text>ClearAll ; Fixture *beam*front* ; Store Group *even* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="274">
+			<text>ClearAll ; Fixture *beam*front* ; Store Group *odd* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="275">
+			<text>ClearAll ; Fixture *beam*front* ; Store Group *left* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="276">
+			<text>ClearAll ; Fixture *beam*front* ; Store Group *right* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="277">
+			<text>ClearAll ; Fixture *led*front* ; Store Group *even* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="278">
+			<text>ClearAll ; Fixture *led*front* ; Store Group *odd* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="279">
+			<text>ClearAll ; Fixture *led*front* ; Store Group *left* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="280">
+			<text>ClearAll ; Fixture *led*front* ; Store Group *right* /r /nc</text>
+			<info>REMOVE FRONT FIXTURES</info>
+		</Macroline>
+		<Macroline index="281">
+			<text>ClearAll ; World 1 ; ClearAll</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="282" delay="0.05">
+			<text>SetVar $fixturetype = HAZE</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="283" delay="0.05">
+			<text>World 1 ; ClearAll ; Fixture *$fixturetype*</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="284" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Assign Macro 1.HorpiDesk.286 Thru 313 /disabled=no ; AddVar $atmocount = 1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="285" delay="0.05" disabled="true">
+			<text>[$atmocount &gt; 1] Assign Macro 1.HorpiDesk.288 Thru 300 /disabled=yes</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="286" delay="0.05" disabled="true">
+			<text>[$atmocount &lt; 1] Assign Macro 1.HorpiDesk.288 Thru 300 /disabled=yes</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="287" delay="0.05" disabled="true">
+			<text>Store Sequence 105 Cue 1 Thru 11 ; Label Sequence 105 &quot;HAZE&quot; ; Appearance Sequence &quot;HAZE&quot; /r=100 /g=100 /b=100</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="288" delay="0.05" disabled="true">
+			<text>Label Sequence 105 Cue 1 &quot;10 %&quot; ; Label Sequence 105 Cue 2 &quot;20 %&quot; ; Label Sequence 105 Cue 3 &quot;30 %&quot; ; Label Sequence 105 Cue 4 &quot;40 %&quot; ; Label Sequence 105 Cue 5 &quot;50 %&quot; ; Label Sequence 105 Cue 6 &quot;60 %&quot; ; Label Sequence 105 Cue 7 &quot;70 %&quot; ; Label Sequence 105 Cue 8 &quot;80 %&quot; ; Label Sequence 105 Cue 9 &quot;90 %&quot; ; Label Sequence 105 Cue 10 &quot;100 %&quot; ; Label Sequence 105 Cue 11 &quot;0 %&quot;</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="289" delay="0.05" disabled="true">
+			<text>Assign Sequence &quot;HAZE&quot; Cue 11 /mode=&quot;release&quot; ; Assign Sequence &quot;HAZE&quot; At Executor 1.$storebutton ; Assign Go ExecButton1 1.$storebutton ; Assign Executor 1.$storebutton /ignoreexectime =on /killprotect=on /swopprotect=on ; Fix Executor 1.$storebutton ; AddVar $storebutton = -1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="290" delay="0.05" disabled="true">
+			<text>Store Sequence 106 Cue 1 Thru 5 ; Label Sequence 106 &quot;BLOW&quot; ; Appearance Sequence &quot;BLOW&quot; /r=50 /g=50 /b=50</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="291" delay="0.05" disabled="true">
+			<text>Label Sequence 106 Cue 1 &quot;25 %&quot; ; Label Sequence 106 Cue 2 &quot;50 %&quot; ; Label Sequence 106 Cue 3 &quot;70 %&quot; ; Label Sequence 106 Cue 4 &quot;100 %&quot; ; Label Sequence 106 Cue 5 &quot;0 %&quot;</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="292" delay="0.05" disabled="true">
+			<text>Assign Sequence &quot;BLOW&quot; Cue 5 /mode=&quot;release&quot; ; Assign Sequence &quot;BLOW&quot; At Executor 1.$storebutton ; Assign Go ExecButton1 1.$storebutton ; Assign Executor 1.$storebutton /ignoreexectime =on /killprotect=on /swopprotect=on ; Fix Executor 1.$storebutton ; AddVar $storebutton = -1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="293" delay="0.05" disabled="true">
+			<text>BlindEdit On ; World 1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="294" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; On Attribute &quot;haze&quot; ; Store World 110 /o /nc ; World 110</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="295" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 10 ; Store Sequence &quot;HAZE&quot; Cue 1 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 20 ; Store Sequence &quot;HAZE&quot; Cue 2 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 30 ; Store Sequence &quot;HAZE&quot; Cue 3 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 40 ; Store Sequence &quot;HAZE&quot; Cue 4 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 50 ; Store Sequence &quot;HAZE&quot; Cue 5 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 60 ; Store Sequence &quot;HAZE&quot; Cue 6 /m /nc</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="296" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 70 ; Store Sequence &quot;HAZE&quot; Cue 7 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 80 ; Store Sequence &quot;HAZE&quot; Cue 8 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 90 ; Store Sequence &quot;HAZE&quot; Cue 9 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 100 ; Store Sequence &quot;HAZE&quot; Cue 10 /m /nc ; ClearAll ; Fixture Thru ; Attribute &quot;haze&quot; At 0 ; Store Sequence &quot;HAZE&quot; Cue 11 /m /nc</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="297" delay="0.05" disabled="true">
+			<text>World 1 ; ClearAll ; Fixture Thru ; On Attribute &quot;blower&quot; ; Store World 110 /o /nc ; World 110</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="298" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;blower&quot; At 25 ; Store Sequence &quot;BLOW&quot; Cue 1 /m / nc ; ClearAll ; Fixture Thru ; Attribute &quot;blower&quot; At 50 ; Store Sequence &quot;BLOW&quot; Cue 2 /m / nc ; ClearAll ; Fixture Thru ; Attribute &quot;blower&quot; At 75 ; Store Sequence &quot;BLOW&quot; Cue 3 /m / nc ; ClearAll ; Fixture Thru ; Attribute &quot;blower&quot; At 100 ; Store Sequence &quot;BLOW&quot; Cue 4 /m / nc ; ClearAll ; Fixture Thru ; Attribute &quot;blower&quot; At 0 ; Store Sequence &quot;BLOW&quot; Cue 5 /m / nc</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="299" delay="0.05" disabled="true">
+			<text>World 1 ; Delete World 110 ; BlindEdit Off</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="300" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *mdg*</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="301" delay="0.05" disabled="true">
+			<text>[$SelectedFixturesCount == 0 ] Assign Macro 1.HorpiDesk.303 Thru 310 /disabled=yes</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="302" delay="0.05" disabled="true">
+			<text>Store Sequence 107 Cue 1 Thru 5 /o /nc ; Label Sequence 107 &quot;MDG&quot; ; Appearance Sequence &quot;MDG&quot; /r=0 /g=0 /b=0</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="303" delay="0.05" disabled="true">
+			<text>Label Sequence &quot;MDG&quot; Cue 1 &quot;HEATING&quot; ; Label Sequence &quot;MDG&quot; Cue 2 &quot;READY TO HAZE&quot; ; Label Sequence &quot;MDG&quot; Cue 3 &quot;HAZE ON&quot; ; Label Sequence &quot;MDG&quot; Cue 4 &quot;COOLING&quot; ; Label Sequence &quot;MDG&quot; Cue 5 &quot;READY TO OFF&quot;</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="304" delay="0.05" disabled="true">
+			<text>Assign Sequence &quot;MDG&quot; Cue 1 /cmd= &quot;appearance sequence MDG /r=100 /g=0 /b=0&quot; ; Assign Sequence &quot;MDG&quot; Cue 2 /cmd= &quot;appearance sequence MDG /r=0 /g=100 /b=0&quot; ; Assign Sequence &quot;MDG&quot; Cue 3 /cmd= &quot;appearance sequence MDG /r=0 /g=100 /b=100&quot; ; Assign Sequence &quot;MDG&quot; Cue 4 /cmd= &quot;appearance sequence MDG /r=100 /g=100 /b=100&quot; ; Assign Sequence &quot;MDG&quot; Cue 5 /cmd= &quot;appearance sequence MDG /r=0 /g=0 /b=0&quot;</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="305" delay="0.05" disabled="true">
+			<text>Assign Sequence &quot;MDG&quot; Cue 2 /trig=follow /trigtime =60 ; Assign Sequence &quot;MDG&quot; Cue 5 /trig=follow /trigtime =480 /mode=&quot;release&quot;</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="306" delay="0.05" disabled="true">
+			<text>Assign Sequence &quot;MDG&quot; At Executor 1.$storebutton ; Assign Go ExecButton1 1.$storebutton ; Assign Executor 1.$storebutton /ignoreexectime =on /killprotect=on /swopprotect=on ; Fix Executor 1.$storebutton ; AddVar $storebutton = -1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="307" delay="0.05" disabled="true">
+			<text>BlindEdit On</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="308" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *mdg* ; Attribute &quot;fixturesleep&quot; At 100 ; Store Sequence &quot;MDG&quot; Cue 1 Thru 3 /m /nc ; ClearAll ; Fixture *mdg* ; Attribute &quot;fixturesleep&quot; At 0 ; Store Sequence &quot;MDG&quot; Cue 4 Thru 5 /m /nc ; ClearAll ; Fixture *mdg* ; Attribute &quot;macros&quot; At 100 ; Store Sequence &quot;MDG&quot; Cue 3 /m /nc ; ClearAll ; Fixture *mdg* ; Attribute &quot;macros&quot; At 0 ; Store Sequence &quot;MDG&quot; Cue 1 + 2 + 4 + 5 /m /nc</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="309" delay="0.05" disabled="true">
+			<text>BlindEdit Off ; ClearAll</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="310" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype* ; Store World &quot;ATMO&quot; /m /nc</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="311" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *$fixturetype* ; Store Group $storegroup /o /nc ; Label Group $storegroup $fixturetype ; Appearance Group $storegroup /r=100 /g=100 /b=100 ; AddVar $storegroup = 1</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="312" delay="0.05" disabled="true">
+			<text>Assign Macro 1.HorpiDesk.286 Thru 313 /disabled=yes</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="313" delay="0.05">
+			<text>[$fixturetype == MDG] Goto Macro 1.HorpiDesk.319</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="314" delay="0.05">
+			<text>[$fixturetype == FAN] SetVar $fixturetype = MDG</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="315" delay="0.05">
+			<text>[$fixturetype == FOG] SetVar $fixturetype = FAN</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="316" delay="0.05">
+			<text>[$fixturetype == HAZE] SetVar $fixturetype = FOG</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="317" delay="0.05">
+			<text>Goto Macro 1.HorpiDesk.284</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="318" delay="0.05">
+			<text>ClearAll</text>
+			<info>WORK WITH HAZES</info>
+		</Macroline>
+		<Macroline index="319" disabled="true">
+			<text>-------------------------------- &quot; VISUAL FIXTURE SETUP &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="320" delay="0.05">
+			<text>ClearAll ; Fixture *resolume*</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="321" delay="0.05">
+			<text>[$SelectedFixturesCount == 0 ] AddVar $storegroup = 1</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="322" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] ClearAll ; Fixture *resolume* ; Store Group $storegroup ; Label Group $storegroup &quot;RESOLUME&quot; ; Appearance Group $storegroup /r=50 /g=0 /b=100 ; AddVar $storegroup = 1</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="323" delay="0.05">
+			<text>ClearAll ; Fixture *bitmap*</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="324" delay="0.05">
+			<text>[$SelectedFixturesCount == 0 ] AddVar $storegroup = 1</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="325" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] ClearAll ; Fixture *bitmap* ; Store Group $storegroup ; Label Group $storegroup &quot;BITMAP&quot; ; Appearance Group $storegroup /r=50 /g=0 /b=100 ; AddVar $storegroup = 1</text>
+			<info>WORK WITH VISUALS</info>
+		</Macroline>
+		<Macroline index="326" disabled="true">
+			<text>-------------------------------- &quot; AUTO BPM SETUP &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="327" delay="0.05">
+			<text>ClearAll ; Fixture *bpm*</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="328" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Assign Macro 1.HorpiDesk.330 Thru 339 /disabled=no</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="329" delay="0.05" disabled="true">
+			<text>AddVar $storefade = 1</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="330" delay="0.05" disabled="true">
+			<text>ClearAll ; Store Effect 100 ; Store Effect 1.100.1 /m /nc</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="331" delay="0.05" disabled="true">
+			<text>ClearAll ; Fixture *bpm* ; On Attribute dim ; Store Effect 1.100.1 /m /nc</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="332" delay="0.05" disabled="true">
+			<text>Assign Attribute dim At Effect 100 ; Assign Effect 100 /groups=0 /speed=60 /speedgroup=&quot;BPM&quot; ; Assign Form 5 At Effect 100</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="333" delay="0.05" disabled="true">
+			<text>Store Remote 3.$remote ; Assign Remote 3.$remote /dmx = 100.1 /type=&quot;CMD&quot; /cmd=&quot;learn specialmaster 3.1&quot;</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="334" delay="0.05" disabled="true">
+			<text>Assign SpecialMaster 3.1 At Executor 1.$storefade ; Fix Executor 1.$storefade ; Appearance SpecialMaster 3.1 /r=0 /g=100 /b=0 ; AddVar $storefade = 100</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="335" delay="0.05" disabled="true">
+			<text>ClearAll ; SelFix Effect 100 ; At Effect 100 ; Store Sequence 150 ; Label Sequence 150 &quot;AUTO SPEED&quot; ; ClearAll ; Store Sequence 150 Cue 2 ; Label Sequence 150 Cue 1 &quot;AUTO&quot; ; Label Sequence 150 Cue 2 &quot;manual&quot;</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="336" delay="0.05" disabled="true">
+			<text>Assign Sequence 150 Cue 1 /cmd=&quot;appearance specialmaster 3.1 /r=100 /g=0 /b=0 ; appearance sequence 150 /r=100 /g=100 /b=0&quot;</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="337" delay="0.05" disabled="true">
+			<text>Assign Sequence 150 Cue 2 /cmd=&quot;appearance specialmaster 3.1 /r=0 /g=100 /b=0 ; appearance sequence 150 /r=0 /g=0 /b=100&quot; /mode=&quot;release&quot;</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="338" delay="0.05" disabled="true">
+			<text>Assign Sequence 150 At Executor 1.$storefade ; Fix Executor 1.$storefade ; Assign Go ExecButton1 Executor 1.$storefade</text>
+			<info>AUTO BPM</info>
+		</Macroline>
+		<Macroline index="339" disabled="true">
+			<text>-------------------------------- &quot; FRONT PRESET &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="340" delay="0.05">
+			<text>ClearAll ; Group *wash*front* ; At Preset 4.&quot;CTO&quot; ; Attribute tilt At -45 ; Store Preset 0.32 /m /nc</text>
+			<info>SAVE FRONT PRESET</info>
+		</Macroline>
+		<Macroline index="341" delay="0.05">
+			<text>ClearAll ; Group *spot*front* ; At Preset 4.&quot;CTO&quot; ; Attribute tilt At -45 ; Store Preset 0.32 /m /nc</text>
+			<info>SAVE FRONT PRESET</info>
+		</Macroline>
+		<Macroline index="342" delay="0.05">
+			<text>ClearAll ; Group *beam*front* ; At Preset 4.&quot;CTO&quot; ; Attribute tilt At -45 ; Store Preset 0.32 /m /nc</text>
+			<info>SAVE FRONT PRESET</info>
+		</Macroline>
+		<Macroline index="343" delay="0.05">
+			<text>ClearAll ; Group *led*front* ; At Preset 4.&quot;CTO&quot; ; Attribute tilt At -45 ; Store Preset 0.32 /m /nc</text>
+			<info>SAVE FRONT PRESET</info>
+		</Macroline>
+		<Macroline index="344" delay="0.05">
+			<text>ClearAll ; Assign Preset 0.32 /special=default</text>
+			<info>SAVE FRONT PRESET</info>
+		</Macroline>
+		<Macroline index="345" disabled="true">
+			<text>-------------------------------- &quot; REMOVE THINGS FROM GROUPS &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="346">
+			<text>ClearAll ; World &quot;PYRO&quot;</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="347">
+			<text>ClearAll ; Fixture Thru ; Store Group &quot;EVEN&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="348">
+			<text>ClearAll ; Fixture Thru ; Store Group &quot;űODD&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="349">
+			<text>ClearAll ; World &quot;ATMO&quot;</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="350">
+			<text>ClearAll ; Fixture Thru ; Store Group &quot;EVEN&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="351">
+			<text>ClearAll ; Fixture Thru ; Store Group &quot;űODD&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="352">
+			<text>ClearAll ; World 1</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="353">
+			<text>ClearAll ; Fixture *resolume* ; Store Group &quot;EVEN&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="354">
+			<text>ClearAll ; Fixture *resolume* ; Store Group &quot;ODD&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="355">
+			<text>ClearAll ; Fixture *bitmap* ; Store Group &quot;EVEN&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="356">
+			<text>ClearAll ; Fixture *bitmap* ; Store Group &quot;ODD&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="357">
+			<text>ClearAll ; Fixture *bpm* ; Store Group &quot;EVEN&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="358">
+			<text>ClearAll ; Fixture *bpm* ; Store Group &quot;ODD&quot; /r /nc</text>
+			<info>REMOVE SHIT FROM E/O GROUPS</info>
+		</Macroline>
+		<Macroline index="359" disabled="true">
+			<text>-------------------------------- &quot; THE END &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="360">
+			<text>SetVar $storegroup =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="361">
+			<text>SetVar $storefade =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="362">
+			<text>SetVar $storebutton =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="363">
+			<text>SetVar $safetyexec =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="364">
+			<text>SetVar $safetyseq =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="365">
+			<text>SetVar $pyroseq =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="366">
+			<text>SetVar $safetymacro =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="367">
+			<text>SetVar $atmocount =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="368">
+			<text>SetVar $pirocount =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="369">
+			<text>SetVar $timer =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="370">
+			<text>SetVar $remote =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="371">
+			<text>SetVar $ypos =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="372">
+			<text>SetVar $layoutnum =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="373">
+			<text>SetVar $storegroup2 =</text>
+			<info>DELETE VARIABLES</info>
+		</Macroline>
+		<Macroline index="374">
+			<text>Page 1 ; World 1 ; ClearAll ; BlindEdit On ; World 1 ; ClearAll ; BlindEdit Off</text>
+			<info>RETURN DEFAULTS</info>
+		</Macroline>
+		<Macroline index="375">
+			<text>Move Macro 1 At 108</text>
+			<info>MOVE MACROS</info>
+		</Macroline>
+		<Macroline index="376">
+			<text>Move Macro 2 Thru 108 At 1</text>
+		</Macroline>
+		<Macroline index="377">
+			<text>SelectDrive 4 ; SaveShow</text>
+			<info>SAVE SHOW</info>
+		</Macroline>
+		<Macroline index="378">
+			<text>SelectDrive 1 ; SaveShow</text>
+			<info>SAVE SHOW</info>
+		</Macroline>
+		<Macroline index="379" disabled="true">
+			<text>-------------------------------- &quot; DELETE THIS SHIT &quot; --------------------------------</text>
+			<info>X X X X X X X X X X</info>
+		</Macroline>
+		<Macroline index="380">
+			<text>Delete Plugin 25 Thru 29 ; (&quot;A SHOW ELKÉSZÜLT&quot;)</text>
+			<info>DELETE THINGS</info>
+		</Macroline>
+		<Macroline index="381">
+			<text>Delete Macro 98 Thru 107</text>
+			<info>DELETE THINGS</info>
+		</Macroline>
+	</Macro>
+</MA>

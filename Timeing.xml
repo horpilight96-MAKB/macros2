@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.malighting.de/grandma2/xml/MA" xsi:schemaLocation="http://schemas.malighting.de/grandma2/xml/MA http://schemas.malighting.de/grandma2/xml/3.9.61/MA.xsd" major_vers="3" minor_vers="9" stream_vers="61">
+	<Info datetime="2025-10-23T20:29:56" showfile="horpi base show - 2025" />
+	<Macro index="255" name="SET USER TIME#2">
+		<Appearance Color="ffffff" />
+		<Macroline index="0">
+			<text>SetVar $fdtime = (&quot;TIME?&quot;)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="256" name="ALL FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>PresetType &quot;position&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>PresetType &quot;position&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>PresetType &quot;gobo&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>PresetType &quot;gobo&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>PresetType &quot;color&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>PresetType &quot;color&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>PresetType &quot;beam&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>PresetType &quot;beam&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>PresetType &quot;focus&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>PresetType &quot;focus&quot; At EffectFade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="257" name="DIM FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="258" name="POS FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;position&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;position&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="259" name="GOBO FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;gobo&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;gobo&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="260" name="COLOR FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;color&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;color&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="261" name="BEAM FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;beam&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;beam&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="262" name="FOCUS FADE AT VAR#2">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;focus&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;focus&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="263" name="ALL DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>PresetType &quot;position&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>PresetType &quot;position&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>PresetType &quot;gobo&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>PresetType &quot;gobo&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>PresetType &quot;color&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>PresetType &quot;color&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>PresetType &quot;beam&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>PresetType &quot;beam&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>PresetType &quot;focus&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>PresetType &quot;focus&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="264" name="DIM DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="265" name="POS DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;position&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;position&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="266" name="GOBO DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;gobo&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;gobo&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="267" name="COLOR DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;color&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;color&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="268" name="BEAM DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;beam&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;beam&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="269" name="FOCUS DELAY AT VAR#2">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;focus&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;focus&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="270" name="ALL RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType Thru</text>
+		</Macroline>
+	</Macro>
+	<Macro index="271" name="DIMMER RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;dimmer&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="272" name="POSITION  RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;position&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="273" name="GOBO RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;gobo&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="274" name="COLOR RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;color&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="275" name="BEAM RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;beam&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="276" name="FOCUS RELEASE#2">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;focus&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="277" name="ALL STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType Thru</text>
+		</Macroline>
+	</Macro>
+	<Macro index="278" name="DIMMER STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;dimmer&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="279" name="POSITION STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;position&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="280" name="GOBO STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;gobo&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="281" name="COLOR STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;color&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="282" name="BEAM STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;beam&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="283" name="FOCUS STOMP#2">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;focus&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="284" name="SHUFFLE SELECTION#2">
+		<Appearance Color="ffff00" />
+		<Macroline index="0">
+			<text>ShuffleSelection</text>
+		</Macroline>
+	</Macro>
+</MA>

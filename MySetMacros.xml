@@ -1,0 +1,612 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.malighting.de/grandma2/xml/MA" xsi:schemaLocation="http://schemas.malighting.de/grandma2/xml/MA http://schemas.malighting.de/grandma2/xml/3.9.60/MA.xsd" major_vers="3" minor_vers="9" stream_vers="60">
+	<Info datetime="2024-02-13T10:11:27" showfile="csak patch 1" />
+	<Macro index="96" name="MAKE GOBO">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 102</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 0 ; Store Preset 3.1 /m /nc ; Copy Preset 3.1 At Preset 0.9 /m /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 0 ; Store Preset 3.1 /m /nc ; Copy Preset 3.1 At Preset 0.9 /m /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 0 ; Store Preset 3.1 /m /nc ; Copy Preset 3.1 At Preset 0.9 /m /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 3 ; Store Preset 3.2 /m /nc ; Copy Preset 3.2 At Preset 0.10 /m /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 3 ; Store Preset 3.2 /m /nc ; Copy Preset 3.2 At Preset 0.10 /m /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 3 ; Store Preset 3.2 /m /nc ; Copy Preset 3.2 At Preset 0.10 /m /nc</text>
+		</Macroline>
+		<Macroline index="8" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 6 ; Store Preset 3.3 /m /nc ; Copy Preset 3.3 At Preset 0.11 /m /nc</text>
+		</Macroline>
+		<Macroline index="9" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 6 ; Store Preset 3.3 /m /nc ; Copy Preset 3.3 At Preset 0.11 /m /nc</text>
+		</Macroline>
+		<Macroline index="10" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 6 ; Store Preset 3.3 /m /nc ; Copy Preset 3.3 At Preset 0.11 /m /nc</text>
+		</Macroline>
+		<Macroline index="11" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 9 ; Store Preset 3.4 /m /nc ; Copy Preset 3.4 At Preset 0.12 /m /nc</text>
+		</Macroline>
+		<Macroline index="12" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 9 ; Store Preset 3.4 /m /nc ; Copy Preset 3.4 At Preset 0.12 /m /nc</text>
+		</Macroline>
+		<Macroline index="13" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 9 ; Store Preset 3.4 /m /nc ; Copy Preset 3.4 At Preset 0.12 /m /nc</text>
+		</Macroline>
+		<Macroline index="14" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 12 ; Store Preset 3.5 /m /nc ; Copy Preset 3.5 At Preset 0.13 /m /nc</text>
+		</Macroline>
+		<Macroline index="15" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 12 ; Store Preset 3.5 /m /nc ; Copy Preset 3.5 At Preset 0.13 /m /nc</text>
+		</Macroline>
+		<Macroline index="16" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 12 ; Store Preset 3.5 /m /nc ; Copy Preset 3.5 At Preset 0.13 /m /nc</text>
+		</Macroline>
+		<Macroline index="17" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 15 ; Store Preset 3.6 /m /nc ; Copy Preset 3.6 At Preset 0.14 /m /nc</text>
+		</Macroline>
+		<Macroline index="18" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 15 ; Store Preset 3.6 /m /nc ; Copy Preset 3.6 At Preset 0.14 /m /nc</text>
+		</Macroline>
+		<Macroline index="19" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 15 ; Store Preset 3.6 /m /nc ; Copy Preset 3.6 At Preset 0.14 /m /nc</text>
+		</Macroline>
+		<Macroline index="20" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1 At 80 ; Store Preset 3.7 /m /nc ; Copy Preset 3.7 At Preset 0.15 /m /nc</text>
+		</Macroline>
+		<Macroline index="21" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2 At 80 ; Store Preset 3.7 /m /nc ; Copy Preset 3.7 At Preset 0.15 /m /nc</text>
+		</Macroline>
+		<Macroline index="22" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3 At 80 ; Store Preset 3.7 /m /nc ; Copy Preset 3.7 At Preset 0.15 /m /nc</text>
+		</Macroline>
+		<Macroline index="23" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1_pos At 50 ; Store Preset 3.8 /m /nc ; Copy Preset 3.8 At Preset 0.16 /m /nc</text>
+		</Macroline>
+		<Macroline index="24" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2_pos At 50 ; Store Preset 3.8 /m /nc ; Copy Preset 3.8 At Preset 0.16 /m /nc</text>
+		</Macroline>
+		<Macroline index="25" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3_pos At 50 ; Store Preset 3.8 /m /nc ; Copy Preset 3.8 At Preset 0.16 /m /nc</text>
+		</Macroline>
+		<Macroline index="26" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1_pos At 60 ; Store Preset 3.9 /m /nc ; Copy Preset 3.9 At Preset 0.17 /m /nc</text>
+		</Macroline>
+		<Macroline index="27" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2_pos At 60 ; Store Preset 3.9 /m /nc ; Copy Preset 3.9 At Preset 0.17 /m /nc</text>
+		</Macroline>
+		<Macroline index="28" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3_pos At 60 ; Store Preset 3.9 /m /nc ; Copy Preset 3.9 At Preset 0.17 /m /nc</text>
+		</Macroline>
+		<Macroline index="29" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo1_pos At 70 ; Store Preset 3.10 /m /nc ; Copy Preset 3.10 At Preset 0.18 /m /nc</text>
+		</Macroline>
+		<Macroline index="30" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo2_pos At 70 ; Store Preset 3.10 /m /nc ; Copy Preset 3.10 At Preset 0.18 /m /nc</text>
+		</Macroline>
+		<Macroline index="31" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute gobo3_pos At 70 ; Store Preset 3.10 /m /nc ; Copy Preset 3.10 At Preset 0.18 /m /nc</text>
+		</Macroline>
+		<Macroline index="32" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationwheel At 0 ; Store Preset 3.11 /m /nc ; Copy Preset 3.11 At Preset 0.19 /m /nc</text>
+		</Macroline>
+		<Macroline index="33" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationwheel At 50 ; Store Preset 3.12 /m /nc ; Copy Preset 3.12 At Preset 0.20 /m /nc</text>
+		</Macroline>
+		<Macroline index="34" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationwheel At 50 ; Store Preset 3.13 /m /nc ; Copy Preset 3.13 At Preset 0.21 /m /nc</text>
+		</Macroline>
+		<Macroline index="35" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationwheel At 50 ; Store Preset 3.14 /m /nc ; Copy Preset 3.14 At Preset 0.22 /m /nc</text>
+		</Macroline>
+		<Macroline index="36" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationindexrotate At 50 ; Store Preset 3.12 /m /nc ; Copy Preset 3.12 At Preset 0.20 /m /nc</text>
+		</Macroline>
+		<Macroline index="37" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationindexrotate At 60 ; Store Preset 3.13 /m /nc ; Copy Preset 3.13 At Preset 0.21 /m /nc</text>
+		</Macroline>
+		<Macroline index="38" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute animationindexrotate At 75 ; Store Preset 3.14 /m /nc ; Copy Preset 3.14 At Preset 0.22 /m /nc</text>
+		</Macroline>
+		<Macroline index="39" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="40">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="97" name="MAKE COLOR">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 103</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;white&quot; ; Store Preset 4.&quot;FEHER&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;red&quot; ; Store Preset 4.&quot;PIROS&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;orange&quot; ; Store Preset 4.&quot;NARANCS&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;yellow&quot; ; Store Preset 4.&quot;SARGA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;fern green&quot; ; Store Preset 4.&quot;LIME&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;green&quot; ; Store Preset 4.&quot;ZOLD&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="8" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;sea green&quot; ; Store Preset 4.&quot;TURKIZ&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="9" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;cyan&quot; ; Store Preset 4.&quot;CIAN&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="10" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;lavender&quot; ; Store Preset 4.&quot;LAVENDER&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="11" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;blue&quot; ; Store Preset 4.&quot;KEK&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="12" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;violet&quot; ; Store Preset 4.&quot;LILA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="13" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;magenta&quot; ; Store Preset 4.&quot;MAGENTA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="14" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;pink&quot; ; Store Preset 4.&quot;PINK&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="15" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;cinegel&quot;.&quot;roscosun 1/8 cto&quot; ; Store Preset 4.&quot;CTO&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="16" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;cinegel&quot;.&quot;quarter blue (1/4 ctb)&quot; ; Store Preset 4.&quot;CTB&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="17" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="18">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="98" name="MAKE COLOR2">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 104</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;white&quot; ; Store Preset 4.&quot;FEHER&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;red&quot; ; Store Preset 4.&quot;PIROS&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;orange&quot; ; Store Preset 4.&quot;NARANCS&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;yellow&quot; ; Store Preset 4.&quot;SARGA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;fern green&quot; ; Store Preset 4.&quot;LIME&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;green&quot; ; Store Preset 4.&quot;ZOLD&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="8" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;sea green&quot; ; Store Preset 4.&quot;TURKIZ&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="9" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;cyan&quot; ; Store Preset 4.&quot;CIAN&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="10" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;lavender&quot; ; Store Preset 4.&quot;LAVENDER&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="11" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;blue&quot; ; Store Preset 4.&quot;KEK&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="12" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;violet&quot; ; Store Preset 4.&quot;LILA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="13" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;magenta&quot; ; Store Preset 4.&quot;MAGENTA&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="14" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;ma colors&quot;.&quot;pink&quot; ; Store Preset 4.&quot;PINK&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="15" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;cinegel&quot;.&quot;roscosun 1/8 cto&quot; ; Store Preset 4.&quot;CTO&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="16" delay="0.01">
+			<text>Fixture Thru ; At Gel &quot;cinegel&quot;.&quot;quarter blue (1/4 ctb)&quot; ; Store Preset 4.&quot;CTB&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="17" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="18">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="99" name="MAKE SHUTTER">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 105</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute shutter At 0 ; Store Preset 5.1 /m /nc ; Copy Preset 5.1 At Preset 0.1 /m /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute shutter At 10 ; Store Preset 5.2 /m /nc ; Copy Preset 5.2 At Preset 0.2 /m /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute shutter At 20 ; Store Preset 5.3 /m /nc ; Copy Preset 5.3 At Preset 0.3 /m /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute shutter At 30 ; Store Preset 5.4 /m /nc ; Copy Preset 5.4 At Preset 0.4 /m /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute shutter At 40 ; Store Preset 5.5 /m /nc ; Copy Preset 5.5 At Preset 0.5 /m /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="100" name="MAKE PRISM">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 106</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectwheel&quot; At 0 ; Store Preset 5.6 /m /nc ; Copy Preset 5.6 At Preset 0.23 /m /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectwheel&quot; At 25 ; Store Preset 5.7 /m /nc ; Copy Preset 5.7 At Preset 0.24 /m /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectwheel&quot; At 50 ; Store Preset 5.8 /m /nc ; Copy Preset 5.8 At Preset 0.25 /m /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectindexrotate&quot; At 50 ; Store Preset 5.9 /m /nc ; Copy Preset 5.9 At Preset 0.26 /m /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectindexrotate&quot; At 60 ; Store Preset 5.10 /m /nc ; Copy Preset 5.10 At Preset 0.27 /m /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute &quot;effectindexrotate&quot; At 75 ; Store Preset 5.11 /m /nc ; Copy Preset 5.11 At Preset 0.28 /m /nc</text>
+		</Macroline>
+		<Macroline index="8" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="101" name="MAKE ZOOM">
+		<Macroline index="0" delay="0.01">
+			<text>BlindEdit On</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>World 107</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute zoom At 0 ; Store Preset 6.1 /m /nc ; Copy Preset 6.1 At Preset 0.6 /m /nc</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute focus At 0 ; Store Preset 6.1 /m /nc ; Copy Preset 6.1 At Preset 0.6 /m /nc</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute zoom At 50 ; Store Preset 6.2 /m /nc ; Copy Preset 6.2 At Preset 0.7 /m /nc</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute focus At 50 ; Store Preset 6.2 /m /nc ; Copy Preset 6.2 At Preset 0.7 /m /nc</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute zoom At 100 ; Store Preset 6.3 /m /nc ; Copy Preset 6.3 At Preset 0.8 /m /nc</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute focus At 100 ; Store Preset 6.3 /m /nc ; Copy Preset 6.3 At Preset 0.8 /m /nc</text>
+		</Macroline>
+		<Macroline index="8" delay="0.5">
+			<text>ClearAll ; World 1 ; ClearAll ; BlindEdit Off ; ClearAll</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="102" name="MAKE POSITION">
+		<Macroline index="0" delay="0.01">
+			<text>World 110</text>
+		</Macroline>
+		<Macroline index="1" delay="0.01">
+			<text>SetVar $loop = 0</text>
+		</Macroline>
+		<Macroline index="2" delay="0.01">
+			<text>SetVar $world = 111</text>
+		</Macroline>
+		<Macroline index="3" delay="0.01">
+			<text>SetVar $world2 = 111</text>
+		</Macroline>
+		<Macroline index="4" delay="0.01">
+			<text>ClearAll ; Fixture *tr1*</text>
+		</Macroline>
+		<Macroline index="5" delay="0.01">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+		</Macroline>
+		<Macroline index="6" delay="0.01">
+			<text>ClearAll ; Fixture *tr2*</text>
+		</Macroline>
+		<Macroline index="7" delay="0.01">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+		</Macroline>
+		<Macroline index="8" delay="0.01">
+			<text>ClearAll ; Fixture *tr3*</text>
+		</Macroline>
+		<Macroline index="9" delay="0.01">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+		</Macroline>
+		<Macroline index="10" delay="0.01">
+			<text>ClearAll ; Fixture *floor*</text>
+		</Macroline>
+		<Macroline index="11" delay="0.01">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+		</Macroline>
+		<Macroline index="12" delay="0.01">
+			<text>ClearAll</text>
+		</Macroline>
+		<Macroline index="13" delay="0.01">
+			<text>World $world2</text>
+		</Macroline>
+		<Macroline index="14" delay="0.01">
+			<text>Fixture Thru ; Plugin &quot;COUNTER&quot;</text>
+		</Macroline>
+		<Macroline index="15" delay="0.01">
+			<text>ClearAll ; BlindEdit On</text>
+		</Macroline>
+		<Macroline index="16" delay="0.01">
+			<text>World $world2</text>
+		</Macroline>
+		<Macroline index="17" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute tilt At 20 ; Store Preset 2.1 Thru 6 + 2.11 + 2.17 + 2.22 /m /nc</text>
+		</Macroline>
+		<Macroline index="18" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute tilt At 60 ; Store Preset 2.7 Thru 10 /m /nc</text>
+		</Macroline>
+		<Macroline index="19" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute tilt At 100 ; Store Preset 2.12 Thru 16 + 2.23 /m /nc</text>
+		</Macroline>
+		<Macroline index="20" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute tilt At 10 ; Store Preset 2.18 Thru 21 /m /nc</text>
+		</Macroline>
+		<Macroline index="21" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute pan At 0 ; Store Preset 2.1 + 7 + 13 + 18 Thru 21 /m /nc</text>
+		</Macroline>
+		<Macroline index="22" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute pan At -20 Thru 20 ; Store Preset 2.2 + 8 + 14 /m /nc</text>
+		</Macroline>
+		<Macroline index="23" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; MAtricksInterleave 2 ; Next ; Attribute &quot;pan&quot; At 25 ; Next ; Attribute &quot;pan&quot; At -25 ; MAtricksReset ; Store Preset 2.3 + 9 + 15 /m /nc</text>
+		</Macroline>
+		<Macroline index="24" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; MAtricksInterleave 2 ; Next ; Attribute &quot;pan&quot; At -25 ; Next ; Attribute &quot;pan&quot; At 25 ; MAtricksReset ; Store Preset 2.4 + 10 + 16 /m /nc</text>
+		</Macroline>
+		<Macroline index="25" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute pan At 15 Thru -15 ; Store Preset 2.5 /m /nc</text>
+		</Macroline>
+		<Macroline index="26" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; Attribute pan At 50 Thru -50 ; Store Preset 2.6 + 12 /m /nc</text>
+		</Macroline>
+		<Macroline index="27" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; MAtricksBlocks $blocks ; Next ; Attribute &quot;pan&quot; At 40 ; Next ; Attribute &quot;pan&quot; At -40 ; MAtricksReset ; Store Preset 2.11 /m /nc</text>
+		</Macroline>
+		<Macroline index="28" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; MAtricksBlocks $blocks ; Next ; Attribute &quot;pan&quot; At 70 ; Next ; Attribute &quot;pan&quot; At -70 ; MAtricksReset ; Store Preset 2.17 /m /nc</text>
+		</Macroline>
+		<Macroline index="29" delay="0.01">
+			<text>ClearAll ; Fixture Thru ; MAtricksBlocks $blocks ; Next ; Attribute &quot;pan&quot; At -20 Thru 20 ; Next ; Attribute &quot;pan&quot; At -20 Thru 20 ; MAtricksReset ; Store Preset 2.22 + 23 /m /nc</text>
+		</Macroline>
+		<Macroline index="30" delay="0.01">
+			<text>BlindEdit Off ; SetVar $blocks = ; ClearAll</text>
+		</Macroline>
+		<Macroline index="31" delay="0.01">
+			<text>AddVar $world2 = 1</text>
+		</Macroline>
+		<Macroline index="32" delay="0.01">
+			<text>AddVar $loop = -1</text>
+		</Macroline>
+		<Macroline index="33" delay="0.01">
+			<text>[$loop &gt; 0 ] Goto Macro 1.&quot;MAKE POSITION&quot;.13</text>
+		</Macroline>
+		<Macroline index="34" delay="0.01">
+			<text>SetVar $loop =</text>
+		</Macroline>
+		<Macroline index="35" delay="0.01">
+			<text>SetVar $world =</text>
+		</Macroline>
+		<Macroline index="36" delay="0.01">
+			<text>SetVar $world2 =</text>
+		</Macroline>
+		<Macroline index="37" delay="0.5">
+			<text>World 1 ; Delete World 110 Thru</text>
+		</Macroline>
+		<Macroline index="38">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="103" name="E/O Maker">
+		<Macroline index="0" delay="0.05">
+			<text>SetVar $loop = 0</text>
+			<info>set variables</info>
+		</Macroline>
+		<Macroline index="1" delay="0.05">
+			<text>SetVar $world = 111</text>
+			<info>set variables</info>
+		</Macroline>
+		<Macroline index="2" delay="0.05">
+			<text>SetVar $world2 = 111</text>
+			<info>set variables</info>
+		</Macroline>
+		<Macroline index="3" />
+		<Macroline index="4" delay="0.05">
+			<text>ClearAll ; Fixture *tr1*</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="5" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="6" delay="0.05">
+			<text>ClearAll ; Fixture *tr2*</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="7" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="8" delay="0.05">
+			<text>ClearAll ; Fixture *tr3*</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="9" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="10" delay="0.05">
+			<text>ClearAll ; Fixture *floor*</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="11" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="12" delay="0.05">
+			<text>ClearAll ; Fixture *front*</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="13" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] Store World $world /o /nc ; AddVar $world = 1 ; AddVar $loop = 1</text>
+			<info>lampa pozi world</info>
+		</Macroline>
+		<Macroline index="14" />
+		<Macroline index="15" delay="0.05">
+			<text>AddVar $storegroup = -3</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="16" delay="0.05">
+			<text>ClearAll</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="17" delay="0.05">
+			<text>World $world2</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="18" delay="0.05">
+			<text>SetVar $inst = 1</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="19" delay="0.05">
+			<text>ClearAll ; Fixture Thru</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="20" delay="0.05">
+			<text>SetVar $off = $SelectedFixturesCount</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="21" delay="0.05">
+			<text>ClearAll ; Fixture Thru</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="22" delay="0.05">
+			<text>If Fixture *.$inst</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="23" delay="0.05">
+			<text>[$SelectedFixturesCount == $off] ClearAll ; AddVar $inst = 99 ; Goto Macro 1.&quot;E/O Maker&quot;.27</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="24" delay="0.05">
+			<text>[$SelectedFixturesCount &gt; 0 ] AddVar $inst = 1 ; Goto Macro 1.&quot;E/O Maker&quot;.22</text>
+			<info>instance szamolas</info>
+		</Macroline>
+		<Macroline index="25" />
+		<Macroline index="26" delay="0.05">
+			<text>[$inst == 100 ] AddVar $inst = 1</text>
+		</Macroline>
+		<Macroline index="27" delay="0.05">
+			<text>ClearAll ; Fixture Thru ; MAtricks $inst ; Next ; Store Group $storegroup /m /nc ; AddVar $storegroup = 1</text>
+		</Macroline>
+		<Macroline index="28">
+			<text>ClearAll ; Fixture Thru ; MAtricks $inst ; Next ; Next ; Store Group $storegroup /m /nc ; AddVar $storegroup = 1</text>
+		</Macroline>
+		<Macroline index="29" />
+		<Macroline index="30" delay="0.05">
+			<text>ClearAll ; Fixture Thru</text>
+		</Macroline>
+		<Macroline index="31" delay="0.5">
+			<text>Plugin &quot;COUNTER&quot;</text>
+		</Macroline>
+		<Macroline index="32">
+			<text>MAtricksReset ; ClearAll ; Fixture Thru ; MAtricksBlocks $blocks ; Next ; Store Group $storegroup /m /nc ; AddVar $storegroup = 1</text>
+		</Macroline>
+		<Macroline index="33">
+			<text>MAtricksReset ; ClearAll ; Fixture Thru ; MAtricksBlocks $blocks ; Next ; Next ; Store Group $storegroup /m /nc</text>
+		</Macroline>
+		<Macroline index="34" delay="0.05">
+			<text>AddVar $loop = -1</text>
+		</Macroline>
+		<Macroline index="35" delay="0.05">
+			<text>[$loop &gt; 0 ] AddVar $world2 = 1 ; Goto Macro 1.&quot;E/O Maker&quot;.16</text>
+		</Macroline>
+		<Macroline index="36" />
+		<Macroline index="37" delay="0.05">
+			<text>SetVar $loop =</text>
+		</Macroline>
+		<Macroline index="38" delay="0.05">
+			<text>SetVar $world =</text>
+		</Macroline>
+		<Macroline index="39" delay="0.05">
+			<text>SetVar $world2 =</text>
+		</Macroline>
+		<Macroline index="40" delay="0.05">
+			<text>SetVar $blocks =</text>
+		</Macroline>
+		<Macroline index="41" delay="0.05">
+			<text>SetVar $interleave =</text>
+		</Macroline>
+		<Macroline index="42" delay="0.05">
+			<text>SetVar $inst =</text>
+		</Macroline>
+		<Macroline index="43" delay="0.05">
+			<text>AddVar $storegroup = 1</text>
+		</Macroline>
+		<Macroline index="44" delay="1">
+			<text>World 1 ; Delete World 111 Thru</text>
+		</Macroline>
+		<Macroline index="45">
+			<text>Go Macro &quot;HorpiDesk&quot;</text>
+		</Macroline>
+	</Macro>
+</MA>

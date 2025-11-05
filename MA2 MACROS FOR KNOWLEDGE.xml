@@ -1,0 +1,2054 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MA xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.malighting.de/grandma2/xml/MA" xsi:schemaLocation="http://schemas.malighting.de/grandma2/xml/MA http://schemas.malighting.de/grandma2/xml/3.9.61/MA.xsd" major_vers="3" minor_vers="9" stream_vers="61">
+	<Info datetime="2025-10-24T22:49:49" showfile="horpi base show - 2025" />
+	<Macro index="0" name="ALL FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>PresetType &quot;position&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>PresetType &quot;position&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>PresetType &quot;gobo&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>PresetType &quot;gobo&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>PresetType &quot;color&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>PresetType &quot;color&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>PresetType &quot;beam&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>PresetType &quot;beam&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>PresetType &quot;focus&quot; At Fade $fdtime</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>PresetType &quot;focus&quot; At EffectFade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="1" name="DIM FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="2" name="POS FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;position&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;position&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="3" name="GOBO FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;gobo&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;gobo&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="4" name="COLOR FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;color&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;color&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="5" name="BEAM FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;beam&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;beam&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="6" name="FOCUS FADE AT VAR">
+		<Appearance Color="00ab00" />
+		<Macroline index="0">
+			<text>PresetType &quot;focus&quot; At EffectFade $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;focus&quot; At Fade $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="8" name="SET USER TIME">
+		<Appearance Color="ffffff" />
+		<Macroline index="0">
+			<text>SetVar $fdtime = (&quot;TIME?&quot;)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="10" name="ALL DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>PresetType &quot;position&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>PresetType &quot;position&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>PresetType &quot;gobo&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>PresetType &quot;gobo&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>PresetType &quot;color&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>PresetType &quot;color&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>PresetType &quot;beam&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>PresetType &quot;beam&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>PresetType &quot;focus&quot; At Delay $fdtime</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>PresetType &quot;focus&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="11" name="DIM DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;dimmer&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;dimmer&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="12" name="POS DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;position&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;position&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="13" name="GOBO DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;gobo&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;gobo&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="14" name="COLOR DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;color&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;color&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="15" name="BEAM DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;beam&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;beam&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="16" name="FOCUS DELAY AT VAR">
+		<Appearance Color="cc9b00" />
+		<Macroline index="0">
+			<text>PresetType &quot;focus&quot; At EffectDelay $fdtime</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>PresetType &quot;focus&quot; At Delay $fdtime</text>
+		</Macroline>
+	</Macro>
+	<Macro index="18" name="TC OFFSET /ACT/">
+		<Appearance Color="65b1ff" />
+		<Macroline index="0">
+			<text>Assign Timecode $ACTSONG /offset= (OFFSET ÉRTÉKE?)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="20" name="ALL RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType Thru</text>
+		</Macroline>
+	</Macro>
+	<Macro index="21" name="DIMMER RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;dimmer&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="22" name="POSITION  RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;position&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="23" name="GOBO RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;gobo&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="24" name="COLOR RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;color&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="25" name="BEAM RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;beam&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="26" name="FOCUS RELEASE">
+		<Appearance Color="7f00ff" />
+		<Macroline index="0">
+			<text>Release PresetType &quot;focus&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="28" name="TC OFFSET /ALL/">
+		<Appearance Color="66b2ff" />
+		<Macroline index="0">
+			<text>Assign Timecode 1 Thru /offset= (OFFSET ÉRTÉKE?)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="30" name="ALL STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType Thru</text>
+		</Macroline>
+	</Macro>
+	<Macro index="31" name="DIMMER STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;dimmer&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="32" name="POSITION STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;position&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="33" name="GOBO STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;gobo&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="34" name="COLOR STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;color&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="35" name="BEAM STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;beam&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="36" name="FOCUS STOMP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Stomp PresetType &quot;focus&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="38" name="SHUFFLE SELECTION">
+		<Appearance Color="ffff00" />
+		<Macroline index="0">
+			<text>ShuffleSelection</text>
+		</Macroline>
+	</Macro>
+	<Macro index="39" name="FIXTURE MANAGEMENT">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="40" name="FIXTURE PATCH">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Assign Selection At Dmx (Univerzum?).(Cím?)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="41" name="FIXTURE PARK">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $parkvalue = (&quot;Park value?&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Park Selection At $parkvalue</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $parkvalue =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="42" name="FIXTURE UNPARK">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Unpark Selection</text>
+		</Macroline>
+	</Macro>
+	<Macro index="43" name="FIXTURE REPLACE /FULL/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Replace Selection With Fixture (Új fixture id?)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="44" name="FIXTURE REPLACE /SELECT/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $REPLACETYPE = (&quot;E=Effekt, S=Seq&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>[$REPLACETYPE == e] Replace Selection With Fixture (Új fixture id?) If Sequence (Melyik fx?)</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>[$REPLACETYPE == s] Replace Selection With Fixture (Új fixture id?) If Sequence (Melyik seq?)</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>SetVar $REPLACETYPE =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="45" name="INSTANCE GROUP MAKER">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Store World 100 /o /nc ; World 100 ; ClearAll ; SetVar $loop = 0</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $FIXTURENAME = (&quot;FIXTURE NEVE?&quot;)</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $SPLITGROUP = (&quot;MELYIK LEGYEN AZ ELSÖ MENTETT GROUP?&quot;)</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>SetVar $STORENAME = $&quot;FIXTURENAME&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>AddVar $STORENAME = &quot; ALL&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Fixture Thru ; Store Group $SPLITGROUP ; Label Group $SPLITGROUP $&quot;STORENAME&quot; ; ClearAll</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>AddVar $SPLITGROUP = 1</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Fixture Thru ; SetVar $COUNTS = $SELECTEDFIXTURESCOUNT ; ClearAll</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>SetVar $INST = 1</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>ClearAll ; Fixture Thru ; If Fixture *.$INST ;</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>[$SELECTEDFIXTURESCOUNT == $COUNTS] Macro 1.&quot;INSTANCE GROUP MAKER&quot;.21</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>[$SELECTEDFIXTURESCOUNT &gt;1] SetVar $STORENAME = $&quot;FIXTURENAME&quot; ; AddVar $STORENAME = &quot; &quot;</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>[$SELECTEDFIXTURESCOUNT &gt;1] SetVar $CONFIRM = $INST ; AddVar $CONFIRM = &quot;. INSTANCE TIPUSA?&quot;</text>
+		</Macroline>
+		<Macroline index="13">
+			<text>[$SELECTEDFIXTURESCOUNT &gt;1] SetVar $TYPEINPUT = ($CONFIRM)</text>
+		</Macroline>
+		<Macroline index="14">
+			<text>[$SELECTEDFIXTURESCOUNT &gt;1] AddVar $STORENAME = $&quot;TYPEINPUT&quot;</text>
+		</Macroline>
+		<Macroline index="15">
+			<text>ClearAll ; SelFix Group $&quot;STORENAME&quot;</text>
+		</Macroline>
+		<Macroline index="16">
+			<text>[$SELECTEDFIXTURESCOUNT &gt;0] Fixture Thru ; If Fixture *.$INST ; Store Group $&quot;STORENAME&quot; /m /nc</text>
+		</Macroline>
+		<Macroline index="17">
+			<text>[$SELECTEDFIXTURESCOUNT == 0] Fixture Thru ; If Fixture *.$INST ; Store Group $SPLITGROUP ; Label Group $SPLITGROUP $&quot;STORENAME&quot; ; AddVar $SPLITGROUP = 1</text>
+		</Macroline>
+		<Macroline index="18">
+			<text>ClearAll ; Fixture Thru ; If Group $&quot;STORENAME&quot; ; Store Group $&quot;STORENAME&quot; /o /nc</text>
+		</Macroline>
+		<Macroline index="19">
+			<text>AddVar $INST = 1 ; Goto Macro 1.&quot;INSTANCE GROUP MAKER&quot;.10</text>
+		</Macroline>
+		<Macroline index="20">
+			<text>ClearAll ; World 1 ; ClearAll ; Delete World 100 ; SetVar $FIXTURENAME = ; SetVar $SPLITGROUP = ; SetVar $STORENAME = ; SetVar $COUNTS = ; SetVar $INST = ; SetVar $CONFIRM = ; SetVar $TYPEINPUT =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="48" name="PRESET / LAYOUT MANAGEMENT">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="49" name="SEARCH HARD VALUES">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;Search Hard Values&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="50" name="PRESET REPLACE /SEQ/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Replace Preset (mirőöl?) With Preset (mire?) If Sequence (melyik seq?)</text>
+			<info>Replaces a preset for all fixtures in one sequence</info>
+		</Macroline>
+	</Macro>
+	<Macro index="51" name="PRESET REPLACE /FX/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Replace Preset (miröl?) With Preset (mire?) If Effect (fx?)</text>
+		</Macroline>
+	</Macro>
+	<Macro index="52" name="JDC LAYOUT MAKER /62ch/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;JDC LAYOUT&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="53" name="MAGIC PANEL R LAYOUT MAKER /116ch/">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;MAGIC PANEL LAYOUT&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="71" name="PAN">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="72" name="PAN INVERT ON">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; World 100 ; BlindEdit On ; Assign Fixture Thru /pandmxinvert=ON ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="73" name="PAN INVERT OFF">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; World 100 ; BlindEdit On ; Assign Fixture Thru /pandmxinvert=OFF ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="74" name="PAN OFFSET VALUE">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $panoffset= (&quot;Pan offset értéke&quot;)</text>
+		</Macroline>
+		<Macroline index="1" delay="0.1">
+			<text>Store World 100 /o ; World 100 ; BlindEdit On ; Assign Fixture Thru /panoffset=$panoffset ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $panoffset=</text>
+		</Macroline>
+	</Macro>
+	<Macro index="75" name="PAN OFFSET -90">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; World 100 ; BlindEdit On ; Assign Fixture Thru /panoffset=-90 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="76" name="PAN OFFSET 0">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; World 100 ; BlindEdit On ; Assign Fixture Thru /panoffset=0 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="77" name="PAN OFFSET 90">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; World 100 ; BlindEdit On ; Assign Fixture Thru /panoffset=90 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="80" name="CORRECTION">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="81" name="UPLOAD CLONE FROM">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.05">
+			<text>Unlock Group &quot;CLONE FROM&quot; ; Store Group &quot;CLONE FROM&quot; /o /nc ; Lock Group &quot;CLONE FROM&quot; ; ClearAll</text>
+		</Macroline>
+	</Macro>
+	<Macro index="82" name="UPLOAD CLONE TO">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Unlock Group &quot;CLONE TO&quot; ; Store Group &quot;CLONE TO&quot; /o /nc ; Lock Group &quot;CLONE TO&quot; ; ClearAll</text>
+		</Macroline>
+	</Macro>
+	<Macro index="83" name="CLEAR CLONE GROUPS">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Unlock Group &quot;CLONE FROM&quot; ; Group &quot;CLONE FROM&quot; ; Store Group &quot;CLONE FROM&quot; /r /nc ; Lock Group &quot;CLONE FROM&quot; ; ClearAll</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Unlock Group &quot;CLONE TO&quot; ; Group &quot;CLONE TO&quot; ; Store Group &quot;CLONE TO&quot; /r /nc ; Lock Group &quot;CLONE TO&quot; ; ClearAll</text>
+		</Macroline>
+	</Macro>
+	<Macro index="84" name="CLONE">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $cloneset = (&quot;Mindent cloneozol? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>[$cloneset == y] SetVar $clonepreset = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>[$cloneset == y] SetVar $cloneeffect = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>[$cloneset == y] SetVar $cloneseq = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>[$cloneset == y] SetVar $clonegroup = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>[$cloneset == y] SetVar $cloneworld = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>[$cloneset == y] SetVar $clonelayout = &quot;y&quot;</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>[$cloneset == y] Assign Macro 1.&quot;CLONE&quot;.12 + 24 + 27 + 30 + 33 + 36 /disabled =yes</text>
+		</Macroline>
+		<Macroline index="8" />
+		<Macroline index="9">
+			<text>Unlock Group &quot;CLONE FROM&quot; ; Unlock Group &quot;CLONE TO&quot; ;</text>
+			<info>UNLOCK</info>
+		</Macroline>
+		<Macroline index="10" />
+		<Macroline index="11">
+			<text>SetVar $clonepreset = (&quot;Preset? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="12" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 0.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="13" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 1.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="14" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 2.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="15" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 3.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="16" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 4.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="17" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 5.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="18" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 6.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="19" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 7.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="20" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 8.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="21" delay="0.1">
+			<text>[$clonepreset == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Preset 9.1 Thru /m /nc</text>
+			<info>PRESET</info>
+		</Macroline>
+		<Macroline index="22" />
+		<Macroline index="23">
+			<text>SetVar $cloneeffect = (&quot;Effect? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="24" delay="0.1">
+			<text>[$cloneeffect == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Effect 1 Thru /m /nc</text>
+			<info>EFFECT</info>
+		</Macroline>
+		<Macroline index="25" />
+		<Macroline index="26">
+			<text>SetVar $cloneseq = (&quot;Sequence? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="27" delay="0.1">
+			<text>[$cloneseq == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Sequence 1 Thru /m</text>
+			<info>SEQUENCE</info>
+		</Macroline>
+		<Macroline index="28" />
+		<Macroline index="29">
+			<text>SetVar $clonegroup = (&quot;Group? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="30" delay="0.1">
+			<text>[$clonegroup  == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Group Thru /m /nc</text>
+			<info>GROUP</info>
+		</Macroline>
+		<Macroline index="31" />
+		<Macroline index="32">
+			<text>SetVar $cloneworld = (&quot;World? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="33" delay="0.1">
+			<text>[$cloneworld == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If World 0.1 Thru /m /nc</text>
+			<info>WORLD</info>
+		</Macroline>
+		<Macroline index="34" />
+		<Macroline index="35">
+			<text>SetVar $clonelayout = (&quot;Layout? Y/N&quot;)</text>
+		</Macroline>
+		<Macroline index="36" delay="0.1">
+			<text>[$clonelayout == y] Clone Group &quot;CLONE FROM&quot; At Group &quot;CLONE TO&quot; If Layout Thru /m /nc</text>
+			<info>LAYOUT</info>
+		</Macroline>
+		<Macroline index="37" />
+		<Macroline index="38">
+			<text>Group &quot;CLONE FROM&quot; ; Store Group &quot;CLONE FROM&quot; /r /nc ; Lock Group &quot;CLONE FROM&quot; ; ClearAll</text>
+			<info>Clear groups</info>
+		</Macroline>
+		<Macroline index="39">
+			<text>Group &quot;CLONE TO&quot; ; Store Group &quot;CLONE TO&quot; /r /nc ; Lock Group &quot;CLONE TO&quot; ; ClearAll</text>
+			<info>Clear groups</info>
+		</Macroline>
+		<Macroline index="40">
+			<text>Assign Macro 1.&quot;CLONE&quot;.12 + 24 + 27 + 30 + 33 + 36 /disabled =no</text>
+		</Macroline>
+		<Macroline index="41">
+			<text>SetVar $clonepreset = ; SetVar $cloneeffect = ; SetVar $cloneseq = ; SetVar $clonegroup = ; SetVar $cloneworld = ; SetVar $clonelayout = ; SetVar $cloneset =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="85" name="PIXEL CLONER">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;PIXEL CLONER&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="88" name="PAN ENC INVERT ON">
+		<Appearance Color="00ffff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; World 100 ; BlindEdit On ; Assign Fixture Thru /panenc.invert=ON ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="89" name="PAN ENC INVERT OFF">
+		<Appearance Color="00ffff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; World 100 ; BlindEdit On ; Assign Fixture Thru /panenc.invert=OFF ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="97" name="PRESET OFFSETER">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;PRESET TO OFFSET&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="98" name="UPDATE FRONT LIGHT FADERS">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SelFix Group &quot;VOCAL&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>At Preset 4.&quot;FEHER&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Store Executor 1.&quot;VOC WH&quot; Cue 1 /o /nc</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>SelFix Group &quot;VOCAL&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>At Preset 4.&quot;FEHER&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Store Executor 1.&quot;KONF&quot; Cue 1 /m /nc</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>SelFix Group &quot;BAND&quot;</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>At Preset 4.&quot;FEHER&quot;</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>Store Executor 1.&quot;BAND WH&quot; Cue 1 /o /nc</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>SelFix Group &quot;BAND&quot;</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>At Preset 4.&quot;LIGHT KEK&quot;</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>Store Executor 1.&quot;KONF&quot; Cue 1 /m /nc</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>ClearAll</text>
+		</Macroline>
+	</Macro>
+	<Macro index="99" name="RECAST">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Plugin &quot;RECAST&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="101" name="LOWLIGHT YELLOW">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>Store Group 1000 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>BlindEdit On ; ClearAll ; Group 1000</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>At 100 ; At Preset 4.&quot;SARGA&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Store Sequence &quot;LOWLIGHT_YELLOW&quot; /o ; ClearAll</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>BlindEdit Off ; Highlight On ; Go Sequence &quot;LOWLIGHT_YELLOW&quot; ; Appearance Macro &quot;LOWLIGHT YELLOW&quot; /r=100 /g=100 /b=0 ; Copy Image 16 At 15 /o /nc</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Assign Macro 1.&quot;LOWLIGHT YELLOW&quot;.7 Thru 8 /disabled = &quot;no&quot; ; Assign Macro 1.&quot;LOWLIGHT YELLOW&quot;.1 Thru 6 /disabled = &quot;yes&quot; ; Off Macro 1.&quot;LOWLIGHT YELLOW&quot;</text>
+		</Macroline>
+		<Macroline index="6" disabled="true">
+			<text>Highlight Off ; Off Sequence &quot;LOWLIGHT_YELLOW&quot; ; Appearance Macro &quot;LOWLIGHT YELLOW&quot; /r=0 /g=0 /b=100 ; Copy Image 17 At 15 /o /nc</text>
+		</Macroline>
+		<Macroline index="7" disabled="true">
+			<text>Assign Macro 1.&quot;LOWLIGHT YELLOW&quot;.1 Thru 6 /disabled = &quot;no&quot; ; Assign Macro 1.&quot;LOWLIGHT YELLOW&quot;.7 Thru 8 /disabled = &quot;yes&quot; ; Off Macro 1.&quot;LOWLIGHT YELLOW&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="119" name="TILT">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="120" name="TILT INVERT ON">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltdmxinvert=ON ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="121" name="TILT INVERT OFF">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltdmxinvert=OFF ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="122" name="TILT OFFSET VALUE">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $tiltoffset= (&quot;Tilt offset értéke&quot;)</text>
+		</Macroline>
+		<Macroline index="1" delay="0.1">
+			<text>Store World 100 /o ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltoffset=$tiltoffset ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $tiltoffset=</text>
+		</Macroline>
+	</Macro>
+	<Macro index="123" name="TILT OFFSET -90">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltoffset=-90 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="124" name="TILT OFFSET 0">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltoffset=0 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="125" name="TILT OFFSET 90">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltoffset=90 ; BlindEdit Off ; World 1 ; Delete World 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="128" name="TRACK MAGIC">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="129" name="SET VARIABLES">
+		<Appearance Color="0000ff" />
+		<Macroline index="0" disabled="true">
+			<text>----------- &quot;USER SETTINGS&quot; -----------</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $firstseqno = 250</text>
+			<info>Elsö track seq száma? /ugyan azoknak kell lenni/</info>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $firstmacrono = 250</text>
+			<info>Elsö macro száma? /ugyan azoknak kell lenni/</info>
+		</Macroline>
+		<Macroline index="3">
+			<text>SetVar $firsttimecodeno = 250</text>
+			<info>Elso timecode száma? /ugyan azoknak kell lenni/</info>
+		</Macroline>
+		<Macroline index="4">
+			<text>SetVar $firstexecpageno = 250</text>
+			<info>Elsö executor page? /ugyan azoknak kell lenni/</info>
+		</Macroline>
+		<Macroline index="5">
+			<text>SetVar $firstviewno = 250</text>
+			<info>Elsö view száma? /ugyan azoknak kell lenni/</info>
+		</Macroline>
+		<Macroline index="6">
+			<text>SetVar $stockviewno = 50</text>
+			<info>Elsö stock view száma?</info>
+		</Macroline>
+		<Macroline index="7">
+			<text>SetVar $tracklistpage = 1</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>SetVar $tracklistbutton = 101</text>
+		</Macroline>
+		<Macroline index="9" disabled="true">
+			<text>----------- &quot;SET VARIABLES&quot; -----------</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>SetVar $seqno = $firstseqno</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>SetVar $macrono = $firstmacrono</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>SetVar $tcno = $firsttimecodeno</text>
+		</Macroline>
+		<Macroline index="13">
+			<text>SetVar $pageno = $firstexecpageno</text>
+		</Macroline>
+		<Macroline index="14">
+			<text>SetVar $viewno = $firstviewno</text>
+		</Macroline>
+		<Macroline index="15">
+			<text>SetVar $trackno = 1</text>
+		</Macroline>
+		<Macroline index="16">
+			<text>SetVar $tracklistseq = $seqno</text>
+			<info>SETLIST LÉTREHOZÁSA</info>
+		</Macroline>
+		<Macroline index="17">
+			<text>AddVar $tracklistseq = -1</text>
+			<info>SETLIST LÉTREHOZÁSA</info>
+		</Macroline>
+		<Macroline index="18" disabled="true">
+			<text>----------- &quot;RUN THE PLUGIN&quot; -----------</text>
+		</Macroline>
+		<Macroline index="19">
+			<text>LUA &quot;trck(&apos;VARS&apos;)&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="130" name="TRACK MAKER">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>LUA &quot;trck(&apos;MAKE&apos;)&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="131" name="RENAME TRACK">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>LUA &quot;trck(&apos;NAME&apos;)&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="132" name="DELETE TRACK">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>LUA &quot;trck(&apos;DELETE&apos;)&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="133" name="CHANGE TRACKLIST">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $seq = $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $tracknums = 1</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Select Executor 1.&quot;TRACKLIST&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Appearance Cue 1 Thru /r=100 /g=0 /b=0</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Move Cue 1 Thru At 100</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Call View &quot;SETLIST&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Assign Macro 1.&quot;CHANGE TRACKLIST&quot;.1 Thru 7 /disabled=&quot;yes&quot;</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>SetVar $cue = (&quot;Hanyas cue a következö track? 0, ha nincs több&quot;)</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>[$cue == 0] Assign Macro 1.&quot;CHANGE TRACKLIST&quot;.1 Thru 7 /disabled=&quot;no&quot; ; Call View &quot;PROG&quot; ; Select Executor $seq ; SetVar $cue = ; SetVar $tracknums = ; SetVar $seq = ; Off Macro &quot;CHANGE TRACKLIST&quot;</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>Move Cue $cue At Cue $tracknums</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>Appearance Cue $tracknums /r=0 /g=50 /b=100</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>AddVar $tracknums = 1</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>Top Macro &quot;CHANGE TRACKLIST&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="136" name="TILT ENC INVERT ON">
+		<Appearance Color="00ffff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltenc.invert=ON ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="137" name="TILT ENC INVERT OFF">
+		<Appearance Color="00ffff" />
+		<Macroline index="0" delay="0.1">
+			<text>Store World 100 /o /nc ; BlindEdit On ; World 100 ; Assign Fixture Thru /tiltenc.invert=OFF ; BlindEdit Off ; World 1 ; Delete World 100 ;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="145" name="REAPER IMPORT">
+		<Appearance Color="00ffff" />
+		<Macroline index="0">
+			<text>Plugin &quot;REAPER IMPORT SEQ&quot;</text>
+		</Macroline>
+		<Macroline index="1" delay="-1">
+			<text>Label Macro &quot;REAPER IMPORT&quot; &quot;CUE DEFAULTS&quot;</text>
+		</Macroline>
+		<Macroline index="2" delay="0.2">
+			<text>Goto $SELECTEDEXEC Cue 0.1</text>
+		</Macroline>
+		<Macroline index="3" delay="0.2">
+			<text>Go $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="4" delay="0.2">
+			<text>SetVar $FirstC = $SELECTEDEXECCUE</text>
+		</Macroline>
+		<Macroline index="5" delay="0.2">
+			<text>Goto $SELECTEDEXEC Cue 0.1</text>
+		</Macroline>
+		<Macroline index="6" delay="0.2">
+			<text>GoBack $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="7" delay="0.2">
+			<text>SetVar $LastC = $SELECTEDEXECCUE</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>Move Cue $FirstC Thru $LastC At 1</text>
+		</Macroline>
+		<Macroline index="9" delay="-1">
+			<text>Label Macro &quot;CUE DEFAULTS&quot; &quot;CUES TO TIMECODE&quot;</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>Plugin &quot;REAPER SEQ TO TC&quot;</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>Label Macro &quot;CUES TO TIMECODE&quot; &quot;REAPER IMPORT&quot;</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>SetVar $FirstC = ; SetVar $LastC =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="146" name="TIMECODE SLOT = MIDI">
+		<Appearance Color="00ffff" />
+		<Macroline index="0" disabled="true">
+			<text>Assign Timecode Thru /slot=2</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Label Macro &quot;TIMECODE SLOT = SMPTE&quot; &quot;TIMECODE SLOT = MIDI&quot;</text>
+		</Macroline>
+		<Macroline index="2" disabled="true">
+			<text>Assign Macro 1.&quot;TIMECODE SLOT = MIDI&quot;.5 Thru 8 /disabled = &quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="3" disabled="true">
+			<text>Assign Macro 1.&quot;TIMECODE SLOT = MIDI&quot;.1 Thru 4 /disabled = &quot;yes&quot; ; Off Macro 1.&quot;TIMECODE SLOT = MIDI&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Assign Timecode Thru /slot=1</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Label Macro &quot;TIMECODE SLOT = MIDI&quot; &quot;TIMECODE SLOT = SMPTE&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Assign Macro 1.&quot;TIMECODE SLOT = SMPTE&quot;.1 Thru 4 /disabled = &quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Assign Macro 1.&quot;TIMECODE SLOT = SMPTE&quot;.5 Thru 8 /disabled = &quot;yes&quot; ; Off Macro 1.&quot;TIMECODE SLOT = SMPTE&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="147" name="DISABLE REAPER">
+		<Appearance Color="00ffff" />
+		<Macroline index="0">
+			<text>SetVar $startmacro = $firstmacrono</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $range = $trackno</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>AddVar $range = -1</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Assign Macro 1.$startmacro.13 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>AddVar $range = -1</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>[$range&lt;=0] Goto Macro 1.159.9</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>AddVar $startmacro = 1</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Goto Macro 1.159.4</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>Label Macro &quot;ENABLE REAPER&quot; &quot;DISABLE REAPER&quot;</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>Assign Macro 1.159.12 Thru 22 /disabled = &quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>Assign Macro 1.159.1 Thru 11 /disabled = &quot;yes&quot; ; Off Macro 1.159</text>
+		</Macroline>
+		<Macroline index="11" disabled="true">
+			<text>SetVar $startmacro = $firstmacrono</text>
+		</Macroline>
+		<Macroline index="12" disabled="true">
+			<text>SetVar $range = $trackno</text>
+		</Macroline>
+		<Macroline index="13" disabled="true">
+			<text>AddVar $range = -1</text>
+		</Macroline>
+		<Macroline index="14" disabled="true">
+			<text>Assign Macro 1.$startmacro.13 /disabled=&quot;yes&quot;</text>
+		</Macroline>
+		<Macroline index="15" disabled="true">
+			<text>AddVar $range = -1</text>
+		</Macroline>
+		<Macroline index="16" disabled="true">
+			<text>[$range&lt;=0] Goto Macro 1.159.20</text>
+		</Macroline>
+		<Macroline index="17" disabled="true">
+			<text>AddVar $startmacro = 1</text>
+		</Macroline>
+		<Macroline index="18" disabled="true">
+			<text>Goto Macro 1.159.15</text>
+		</Macroline>
+		<Macroline index="19" disabled="true">
+			<text>Label Macro &quot;DISABLE REAPER&quot; &quot;ENABLE REAPER&quot;</text>
+		</Macroline>
+		<Macroline index="20" disabled="true">
+			<text>Assign Macro 1.159.1 Thru 11 /disabled = &quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="21" disabled="true">
+			<text>Assign Macro 1.159.12 Thru 22 /disabled = &quot;yes&quot; ; Off Macro 1.159</text>
+		</Macroline>
+	</Macro>
+	<Macro index="156" name="DESK SETUP">
+		<Appearance Color="4c4c4c" />
+		<Macroline index="0" />
+	</Macro>
+	<Macro index="157" name="SAVE AS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>SetVar $newname = (&quot;Show új neve? /a jelenlegi név kiegészítése/&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $showname = $showfile</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>AddVar $showname = &quot; - &quot;</text>
+		</Macroline>
+		<Macroline index="3" delay="-1">
+			<text>AddVar $showname = $newname</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>SelectDrive 4</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>SaveShow $&quot;newname&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>SelectDrive 4</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>SaveShow $&quot;newname&quot;</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>SetVar $newname =</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>SetVar $showname =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="158" name="CLEANUP PRESETS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Plugin &quot;CLEAN PRESET&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="159" name="CLEAN DESK">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Plugin &quot;CLEANUP&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="160" name="RESET SETUPS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>ChangeDest &quot;settings&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Assign &quot;Global&quot; /Telnet= &quot;Login Disabled&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Assign &quot;Global&quot; /Remotes= &quot;Login Disabled&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Assign &quot;Global&quot; /Agenda = &quot;stopped&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>ChangeDest /</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Highlight Off</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Solo Off</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Blind Off</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>BlindEdit Off</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>PreviewEdit Off</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>World 1</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>ClearAll</text>
+		</Macroline>
+		<Macroline index="12">
+			<text>ResetDmxSelection</text>
+		</Macroline>
+		<Macroline index="13">
+			<text>Off DmxUniverse Thru</text>
+		</Macroline>
+		<Macroline index="14">
+			<text>SpecialMaster &quot;Grandmaster&quot;.&quot;Grand&quot; At 100</text>
+		</Macroline>
+	</Macro>
+	<Macro index="161" name="NETWORK SPEED TEST">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>NetworkSpeedTest</text>
+			<info>Tests the network speed from this console to other consoles and NPUs</info>
+		</Macroline>
+	</Macro>
+	<Macro index="166" name="CHAT">
+		<Appearance Color="00ffff" />
+		<InfoItems>
+			<Info date="2018-12-14T00:00:00">Adds the user name and the host name to the chat message.</Info>
+		</InfoItems>
+		<Macroline index="0">
+			<text>SetUserVar $ChatMessage = (&quot;Üzenet?&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>AddUserVar $ChatMessage = &quot; / &quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>AddUserVar $ChatMessage = $&quot;USER&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>AddUserVar $ChatMessage = &quot; / &quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>AddUserVar $ChatMessage = $&quot;HOSTNAME&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Chat $&quot;ChatMessage&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>SetUserVar $ChatMessage</text>
+		</Macroline>
+	</Macro>
+	<Macro index="167" name="LIST ALERTS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>List Messages /cnd = &quot;type = &apos;alert&apos;&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="168" name="LIST ERRORS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>List Messages /cnd = &quot;type = &apos;error&apos;&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="169" name="LIST WARNINGS">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>List Messages /cnd = &quot;type = &apos;warning&apos;&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="170" name="LIST INFO">
+		<Appearance Color="ffff00" />
+		<Macroline index="0">
+			<text>List Messages /cnd = &quot;type = &apos;info&apos;&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="190" name="EDIT TC">
+		<Appearance Color="650000" />
+		<Macroline index="0">
+			<text>Edit Timecode $ACTSONG</text>
+		</Macroline>
+	</Macro>
+	<Macro index="191" name="EDIT SEQ">
+		<Appearance Color="650000" />
+		<Macroline index="0">
+			<text>Edit Sequence $ACTSONG</text>
+		</Macroline>
+	</Macro>
+	<Macro index="192" name="ACT PAGE">
+		<Appearance Color="650000" />
+		<Macroline index="0">
+			<text>Page $ACTSONG</text>
+		</Macroline>
+	</Macro>
+	<Macro index="193" name="LAMP ON SELECTION">
+		<Appearance Color="01ff00" />
+		<Macroline index="0">
+			<text>Store Group 1000 /o /nc ; ClearAll</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Group 1000 ; At 0 ; At Preset 0.&quot;LAMP ON&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Store Sequence 161 Cue 1 /o ; ClearAll</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Group 1000 ; Call Sequence 161 Cue 1 ; Store Sequence 161 Cue 2 /rel ; ClearAll</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Goto Executor 1.215 Cue 1 ; Delete Group 1000</text>
+		</Macroline>
+	</Macro>
+	<Macro index="194" name="LAMP OFF SELECTION">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Store Group 1000 /o /nc ; ClearAll</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Group 1000 ; At 0 ; At Preset 0.&quot;LAMP OFF&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Store Sequence 161 Cue 1 /o ; ClearAll</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Group 1000 ; Call Sequence 161 Cue 1 ; Store Sequence 161 Cue 2 /rel ; ClearAll</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Goto Executor 1.215 Cue 1 ; Delete Group 1000</text>
+		</Macroline>
+	</Macro>
+	<Macro index="195" name="RESET SELECTION">
+		<Appearance Color="ffff00" />
+		<Macroline index="0">
+			<text>Store Group 1000 /o /nc ; ClearAll</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Group 1000 ; At 0 ; At Preset 0.&quot;RESET&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Store Sequence 161 Cue 1 /o ; ClearAll</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Group 1000 ; Call Sequence 161 Cue 1 ; Store Sequence 161 Cue 2 /rel ; ClearAll</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Goto Executor 1.215 Cue 1 ; Delete Group 1000</text>
+		</Macroline>
+	</Macro>
+	<Macro index="196" name="IP SETUP">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>SetVar $NETWORKNUMBER = (&quot;Melyik kijárat?&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $NEWIP = (&quot;Új IP cím?&quot;)</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>SetVar $NEWMASK = (&quot;Új maszk? 0, ha nincs változás&quot;)</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>[$NETWORKNUMBER == 1] SetVar $eth = 0</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>[$NETWORKNUMBER == 2] SetVar $eth = 1</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>[$NEWMASK == 0] SetIP eth$eth $NEWIP ; Off Macro 1.&quot;ETHERCON SETUP&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>SetIP eth$eth $NEWIP /mask= $NEWMASK</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>[$NETWORKNUMBER == 1] Label Macro 1.200 $NEWIP</text>
+		</Macroline>
+		<Macroline index="8">
+			<text>[$NETWORKNUMBER == 2] Label Macro 1.199 $NEWIP</text>
+		</Macroline>
+		<Macroline index="9">
+			<text>SetVar $NETWORKNUMBER =</text>
+		</Macroline>
+		<Macroline index="10">
+			<text>SetVar $NEWIP =</text>
+		</Macroline>
+		<Macroline index="11">
+			<text>SetVar $NEWMASK =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="197" name="127.0.0.1">
+		<Macroline index="0">
+			<text>Go Macro 1.&quot;IP SETUP&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="198" name="2.0.0.101">
+		<Appearance Color="00ff00" />
+		<Macroline index="0" disabled="true">
+			<text>Assign Root 4.1 /OutActive = &quot;On&quot;</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Appearance Macro 1.199 /r=0 /g=100 /b=0</text>
+		</Macroline>
+		<Macroline index="2" disabled="true">
+			<text>Copy Image 89 At 88 /o /nc</text>
+		</Macroline>
+		<Macroline index="3" disabled="true">
+			<text>Assign Macro 1.199.5 Thru 8 /disabled=&quot;no&quot; ; Assign Macro 1.199.1 Thru 4 /disabled=&quot;yes&quot; ; Off Macro 1.199</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Assign Root 4.1 /OutActive = &quot;Off&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Appearance Macro 1.199 /r=100 /g=0 /b=0</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Copy Image 90 At 88 /o /nc</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Assign Macro 1.199.1 Thru 4 /disabled=&quot;no&quot; ; Assign Macro 1.199.5 Thru 8 /disabled=&quot;yes&quot; ; Off Macro 1.199</text>
+		</Macroline>
+	</Macro>
+	<Macro index="199" name="169.254.4.250">
+		<Appearance Color="00ff00" />
+		<Macroline index="0" disabled="true">
+			<text>Assign Root 4.4 /OutActive = &quot;On&quot;</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Appearance Macro 1.200 /r=0 /g=100 /b=0</text>
+		</Macroline>
+		<Macroline index="2" disabled="true">
+			<text>Copy Image 92 At 91 /o /nc</text>
+		</Macroline>
+		<Macroline index="3" disabled="true">
+			<text>Assign Macro 1.200.5 Thru 8 /disabled=&quot;no&quot; ; Assign Macro 1.200.1 Thru 4 /disabled=&quot;yes&quot; ; Off Macro 1.200</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Assign Root 4.4 /OutActive = &quot;Off&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Appearance Macro 1.200 /r=100 /g=0 /b=0</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Copy Image 93 At 91 /o /nc</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Assign Macro 1.200.1 Thru 4 /disabled=&quot;no&quot; ; Assign Macro 1.200.5 Thru 8 /disabled=&quot;yes&quot; ; Off Macro 1.200</text>
+		</Macroline>
+	</Macro>
+	<Macro index="200" name="PAN INV">
+		<Macroline index="0" delay="-1">
+			<text>Macro 1.&quot;PAN INVERT ON&quot;</text>
+		</Macroline>
+		<Macroline index="1" delay="-1">
+			<text>Macro 1.&quot;PAN INVERT OFF&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="201" name="TILT INV">
+		<Macroline index="0" delay="-1">
+			<text>Macro 1.&quot;TILT INVERT ON&quot;</text>
+		</Macroline>
+		<Macroline index="1" delay="-1">
+			<text>Macro 1.&quot;TILT INVERT OFF&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="202" name="USER OFFSET">
+		<Appearance Color="0000ff" />
+		<Macroline index="0">
+			<text>SetVar $offsettype = (&quot;Offset típusa? p/t?&quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>SetVar $offset= (&quot;Offset értéke?&quot;)</text>
+		</Macroline>
+		<Macroline index="2" delay="0.1">
+			<text>Store World 100 /o ; World 100 ; BlindEdit On ; Assign Fixture Thru /panoffset=$panoffset ; World 1 ; BlindEdit Off ; Delete World 100</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>[$offsettype = p] Assign Fixture Thru /panoffset=$offset</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>[$offsettype = t] Assign Fixture Thru /tiltoffset=$offset</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>World 1 ; BlindEdit Off ; Delete World 100</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>SetVar $offsettype =</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>SetVar $offset=</text>
+		</Macroline>
+	</Macro>
+	<Macro index="203" name="SAFETY">
+		<Macroline index="0" disabled="true">
+			<text>Go Executor 1.&quot;PIRO OFF&quot; ; Goto Executor 1.&quot;SAFETY&quot; Cue 1 ; Copy Image 21 At 18 /o /nc ; Assign Macro 1.&quot;PIRO SAFETY&quot;.1 + 2 /disabled=&quot;yes&quot; ; Assign Macro 1.&quot;PIRO ACTIVE&quot;.1 + 2 /disabled=&quot;yes&quot;</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Assign Empty ExecButton1 1.&quot;PIRO ACTIVE&quot; ; Assign Empty ExecButton1 1.&quot;PIRO OFF&quot;</text>
+		</Macroline>
+		<Macroline index="2" disabled="true">
+			<text>Assign Macro 1.&quot;SAFETY&quot;.5 Thru 8 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="3" disabled="true">
+			<text>Assign Macro 1.&quot;SAFETY&quot;.1 Thru 4 /disabled=&quot;yes&quot; ; Off Macro 1.&quot;SAFETY&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Go Executor 1.&quot;PIRO OFF&quot; ; Goto Executor 1.&quot;SAFETY&quot; Cue 2 ; Copy Image 20 At 18 /o /nc ; Assign Macro 1.&quot;PIRO SAFETY&quot;.1 + 2 /disabled=&quot;no&quot; ; Assign Macro 1.&quot;PIRO ACTIVE&quot;.1 + 2 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Assign Go ExecButton1 1.&quot;PIRO ACTIVE&quot; ; Assign Go ExecButton1 1.&quot;PIRO OFF&quot;</text>
+		</Macroline>
+		<Macroline index="6">
+			<text>Assign Macro 1.&quot;SAFETY&quot;.1 Thru 4 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="7">
+			<text>Assign Macro 1.&quot;SAFETY&quot;.5 Thru 8 /disabled=&quot;yes&quot; ; Off Macro 1.&quot;SAFETY&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="204" name="PIRO SAFETY">
+		<Appearance Color="ff0000" />
+		<Macroline index="0" disabled="true">
+			<text>Off Executor 1.&quot;PIRO ACTIVE&quot;</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Go Executor 1.&quot;PIRO OFF&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="205" name="PIRO ACTIVE">
+		<Appearance Color="01ff00" />
+		<Macroline index="0" disabled="true">
+			<text>Off Executor 1.&quot;PIRO OFF&quot;</text>
+		</Macroline>
+		<Macroline index="1" disabled="true">
+			<text>Go Executor 1.&quot;PIRO ACTIVE&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="206" name="POWER TEST">
+		<Macroline index="0">
+			<text>SetVar $Confirm = (&quot;Biztosan elkezded a terheléstesztet? i/n /2PERCIG TART!/ &quot;)</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>[$Confirm == &quot;n&quot;] Off Macro 1.&quot;POWER TEST&quot;</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>[$Confirm == &quot;N&quot;] Off Macro 1.&quot;POWER TEST&quot;</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>[$Confirm == &quot;i&quot;] Goto Sequence &quot;POWER TEST&quot; Cue 1 ; Go Sequence &quot;POWER TEST BG&quot;</text>
+		</Macroline>
+		<Macroline index="4" delay="-1">
+			<text>[$Confirm == &quot;I&quot;] Goto Sequence &quot;POWER TEST&quot; Cue 1 ; Go Sequence &quot;POWER TEST BG&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Goto Sequence &quot;POWER TEST&quot; Cue 2</text>
+		</Macroline>
+	</Macro>
+	<Macro index="207" name="BUSKING PAGE">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetVar $OLDPAGE = $FADERPAGE</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Page 8</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Appearance Macro 1.208 /r=100 /g=0 /b=0</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>Label Macro 1.208 &quot;OFF BUSKING PAGE&quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Assign Macro 1.208.7 Thru 12 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Assign Macro 1.208.1 Thru 6 /disabled=&quot;yes&quot; ; Off Macro 1.208</text>
+		</Macroline>
+		<Macroline index="6" disabled="true">
+			<text>Page $OLDPAGE</text>
+		</Macroline>
+		<Macroline index="7" disabled="true">
+			<text>Appearance Macro 1.208 /r=0 /g=100 /b=50</text>
+		</Macroline>
+		<Macroline index="8" disabled="true">
+			<text>Label Macro 1.208 &quot;BUSKING PAGE&quot;</text>
+		</Macroline>
+		<Macroline index="9" disabled="true">
+			<text>SetVar $OLDPAGE =</text>
+		</Macroline>
+		<Macroline index="10" disabled="true">
+			<text>Assign Macro 1.208.1 Thru 6 /disabled=&quot;no&quot;</text>
+		</Macroline>
+		<Macroline index="11" disabled="true">
+			<text>Assign Macro 1.208.7 Thru 12 /disabled=&quot;yes&quot; ; Off Macro 1.208 ; Off Page &quot;BUSKING&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="208" name="ALL">
+		<Appearance Color="000000" />
+	</Macro>
+	<Macro index="209" name="WASH" />
+	<Macro index="210" name="SPOT" />
+	<Macro index="211" name="BEAM" />
+	<Macro index="212" name="OFF FX">
+		<Appearance Color="ff0000" />
+		<Macroline index="0">
+			<text>Macro 1.&quot;OFF ALL COLOR&quot;</text>
+			<info>COLOR</info>
+		</Macroline>
+		<Macroline index="1">
+			<text>Top Executor 8.7 Thru 10</text>
+			<info>DIMMER</info>
+		</Macroline>
+		<Macroline index="2">
+			<text>Off Executor 7.101 Thru 118</text>
+			<info>POSITION</info>
+		</Macroline>
+	</Macro>
+	<Macro index="213" name="ALL COLOR">
+		<Macroline index="0">
+			<text>Copy Image 105 At 100 Thru 104 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Goto Executor 6.11</text>
+		</Macroline>
+	</Macro>
+	<Macro index="214" name="OFF ALL COLOR">
+		<Macroline index="0">
+			<text>Copy Image 106 At 100 Thru 104 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Off Executor 6.11 Thru 15</text>
+		</Macroline>
+	</Macro>
+	<Macro index="215" name="WASH COLOR">
+		<Macroline index="0">
+			<text>Copy Image 105 At 101 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Goto Executor 6.12</text>
+		</Macroline>
+	</Macro>
+	<Macro index="216" name="OFF WASH COLOR">
+		<Macroline index="0">
+			<text>Copy Image 106 At 101 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Off Executor 6.12</text>
+		</Macroline>
+	</Macro>
+	<Macro index="217" name="SPOT COLOR">
+		<Macroline index="0">
+			<text>Copy Image 105 At 102 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Goto Executor 6.13</text>
+		</Macroline>
+	</Macro>
+	<Macro index="218" name="OFF SPOT COLOR">
+		<Macroline index="0">
+			<text>Copy Image 106 At 102 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Off Executor 6.13</text>
+		</Macroline>
+	</Macro>
+	<Macro index="219" name="BEAM COLOR">
+		<Macroline index="0">
+			<text>Copy Image 105 At 103 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Goto Executor 6.14</text>
+		</Macroline>
+	</Macro>
+	<Macro index="220" name="OFF BEAM COLOR">
+		<Macroline index="0">
+			<text>Copy Image 106 At 103 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Off Executor 6.14</text>
+		</Macroline>
+	</Macro>
+	<Macro index="221" name="PIX COLOR">
+		<Macroline index="0">
+			<text>Copy Image 105 At 104 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Goto Executor 6.15</text>
+		</Macroline>
+	</Macro>
+	<Macro index="222" name="OFF PIX COLOR">
+		<Macroline index="0">
+			<text>Copy Image 106 At 104 /o /nc</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Off Executor 6.15</text>
+		</Macroline>
+	</Macro>
+	<Macro index="223" name="RDM Global On">
+		<Macroline index="0">
+			<text>Assign Root .&quot;Settings&quot;.&quot;Global&quot; /RDM=On</text>
+			<info>Switches RDM global on.</info>
+		</Macroline>
+	</Macro>
+	<Macro index="224" name="RDM Global Off">
+		<Macroline index="0">
+			<text>Assign Root .&quot;Settings&quot;.&quot;Global&quot; /RDM=Off</text>
+			<info>Switches RDM global on.</info>
+		</Macroline>
+	</Macro>
+	<Macro index="225" name="RDM AUTOMATCH SELECTION">
+		<Macroline index="0">
+			<text>RdmAutomatch Selection</text>
+			<info>Tries to match MA2 fixtures with discovered RDM devices. Same DMX footprint, DMX start address, Universe and RDM FixtureType ID are a must.</info>
+		</Macroline>
+	</Macro>
+	<Macro index="238" name="LayoutFX">
+		<Appearance Color="00ffff" />
+		<Macroline index="0">
+			<text>Plugin LayoutFX</text>
+		</Macroline>
+	</Macro>
+	<Macro index="239" name="lfxLayout _18_">
+		<Appearance Color="00cbcb" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_LAYOUT = (&quot;Specify layout. &lt;Please&gt;=Selected&quot;)</text>
+			<info>This macro sets the LayoutFX option</info>
+		</Macroline>
+		<Macroline index="1" />
+		<Macroline index="2">
+			<text>SetUserVar $name = &quot;&apos;lfxLayout _&quot;</text>
+			<info>The following lines update the macro label</info>
+		</Macroline>
+		<Macroline index="3">
+			<text>AddUserVar $name = $LFX_LAYOUT; AddUserVar $name = &quot;_&apos;&quot;; Label Macro lfxLAYOUT* $name</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>[$name==&quot;&apos;lfxLayout _&quot;] Label Macro lfxLAYOUT* &quot;lfxLayout SELECTED&quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>SetUserVar $name =</text>
+		</Macroline>
+	</Macro>
+	<Macro index="240" name="lfx_POS Center">
+		<Appearance Color="00cbcb" />
+		<Macroline index="0">
+			<text>Goto Executor 1.186</text>
+		</Macroline>
+	</Macro>
+	<Macro index="241" name="lfx_FORM CIRCLE">
+		<Appearance Color="00cbcb" />
+		<Macroline index="0">
+			<text>Goto Executor 1.187</text>
+		</Macroline>
+	</Macro>
+	<Macro index="242" name="lfx_ACCEL OFF">
+		<Appearance Color="00cbcb" />
+		<Macroline index="0">
+			<text>Goto Executor 1.188 ; Off Macro 1.242</text>
+		</Macroline>
+	</Macro>
+	<Macro index="243" name="lfx_GRID ON">
+		<Appearance Color="00cbcb" />
+		<Macroline index="0">
+			<text>Goto Executor 1.189</text>
+		</Macroline>
+	</Macro>
+	<Macro index="247" name="PRE LOAD">
+		<Appearance Color="ffff00" />
+		<Macroline index="0">
+			<text>SetVar $lastselected = $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Select @</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Load</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>AddVar $loadmastergo = $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>AddVar $loadmastergo = &quot; + &quot;</text>
+		</Macroline>
+		<Macroline index="5">
+			<text>Select Executor $lastselected</text>
+		</Macroline>
+	</Macro>
+	<Macro index="248" name="MASTER GO">
+		<Appearance Color="00ff00" />
+		<Macroline index="0">
+			<text>SetVar $lastselected = $SELECTEDEXEC</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Select Executor $loadmastergo</text>
+		</Macroline>
+		<Macroline index="2">
+			<text>Go</text>
+		</Macroline>
+		<Macroline index="3">
+			<text>SetVar $loadmastergo = &quot; &quot;</text>
+		</Macroline>
+		<Macroline index="4">
+			<text>Select Executor $lastselected</text>
+		</Macroline>
+	</Macro>
+	<Macro index="703" name="TOP LEFT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;TopLeft&quot; ; Label Macro lfx_POS* &quot;lfx_POS TopLeft&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="704" name="TOP CENTER">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;TopCenter&quot; ; Label Macro lfx_POS* &quot;lfx_POS TopCenter&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="705" name="TOP  RIGHT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;TopRight&quot; ; Label Macro lfx_POS* &quot;lfx_POS TopRight&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="706" name="LEFT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;Left&quot; ; Label Macro lfx_POS* &quot;lfx_POS Left&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_POS* &quot;lfx_POS Left&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="707" name="CENTER">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;Center&quot; ; Label Macro lfx_POS* &quot;lfx_POS Center&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_POS* &quot;lfx_POS Center&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="708" name=" RIGHT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;Right&quot; ; Label Macro lfx_POS* &quot;lfx_POS Right&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="709" name="BOTTOM LEFT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;BL&quot; ; Label Macro lfx_POS* &quot;lfx_POS BotLeft&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_POS* &quot;lfx_POS BotLeft&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="710" name="BOTTOM CENTER">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;BC&quot; ; Label Macro lfx_POS* &quot;lfx_POS BotCenter&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="711" name="BOTTOM RIGHT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_POS = &quot;BR&quot; ; Label Macro lfx_POS* &quot;lfx_POS BotRight&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="712" name="GRID OFF">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_GRID =</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_GRID* &quot;lfx_GRID OFF&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="713" name="GRID ON">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_GRID = &quot;On&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_GRID* &quot;lfx_GRID ON&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="714" name="ACCEL OFF">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_ACCEL = ; Label Macro lfx_ACCEL* &quot;lfx_ACCEL OFF&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="715" name="ACCEL 0.25">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_ACCEL = &quot;0.25&quot; ; Label Macro lfx_ACCEL* &quot;lfx_ACCEL 0.25&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="716" name="ACCEL 0.5">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_ACCEL = &quot;0.5&quot; ; Label Macro lfx_ACCEL* &quot;lfx_ACCEL 0.5&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="717" name="ACCEL 0.75">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_ACCEL = &quot;0.75&quot; ; Label Macro lfx_ACCEL* &quot;lfx_ACCEL 0.75&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="718" name="LINE 0 /VERT/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINEV</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 0&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="719" name="LINE 30">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE30</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 30&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="720" name="LINE 45">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE45</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 45&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="721" name="LINE 60">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE60</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 60&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="722" name="LINE 90 /HORI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINEH</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 90&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="723" name="LINE 120">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE120</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 120&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="724" name="LINE 135">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE135</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 135&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="725" name="LINE 150">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE150</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 150&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="726" name="LINE 180 /VERT/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = LINE180</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM LINE 180&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="727" name="CIRCLE">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = CIRCLE</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM CIRCLE&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="728" name="OVAL">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = OVAL</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM OVAL&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="729" name="OVAL 2:1 /HORI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;OVAL2:1&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM OVAL2:1&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="730" name="OVAL 4:1 /HORI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;OVAL4:1&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM OVAL4:1&apos;&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="731" name="OVAL 1:2 /VERT/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;OVAL1:2&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM OVAL1:2&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="732" name="OVAL 1:4 /VERT/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;OVAL1:4&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM OVAL1:4&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="733" name="RECT">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = RECT</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM RECT&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="734" name="RECT 2:1 /HORI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;RECT2:1&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM RECT2:1&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="735" name="RECT 4:1 /HORI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;RECT4:1&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM RECT4:1&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="736" name="RECT 1:2 /VERTI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;RECT1:2&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM RECT1:2&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="737" name="RECT 1:4 /VERTI/">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = &quot;RECT1:4&quot;</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM RECT1:4&quot;</text>
+		</Macroline>
+	</Macro>
+	<Macro index="738" name="SQUARE">
+		<Appearance Color="00ff7f" />
+		<Macroline index="0">
+			<text>SetUserVar $LFX_FORM = SQUARE</text>
+		</Macroline>
+		<Macroline index="1">
+			<text>Label Macro lfx_FORM* &quot;lfx_FORM SQUARE&quot;</text>
+		</Macroline>
+	</Macro>
+</MA>
